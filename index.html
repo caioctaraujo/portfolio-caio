@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Caio Torres — Product Designer</title>
+<meta name="description" content="Portfólio de Caio Torres — Product Designer e Design Engineer em Recife, Brasil." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%237c5cff'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a href="#inicio" class="brand" aria-label="Caio Torres — início">
+      <span class="brand-mark"></span>
+      <span class="brand-text">Caio Torres</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="#inicio"  class="nav-link is-active" data-i18n="nav.home">Início</a>
+      <a href="#projetos" class="nav-link" data-i18n="nav.work">Projetos</a>
+      <a href="#sobre"   class="nav-link" data-i18n="nav.about">Sobre mim</a>
+      <a href="#contato" class="nav-link nav-link--cta" data-i18n="nav.contact">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Alternar idioma">
+        <span class="lang-opt" data-lang="pt">PT</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-opt" data-lang="en">EN</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ INÍCIO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="glow glow--a"></div>
+    <div class="glow glow--b"></div>
+    <div class="grain"></div>
+  </div>
+
+  <div class="wrap hero-inner">
+    <p class="eyebrow reveal" data-i18n="hero.eyebrow">Recife, Brasil — disponível para novos projetos</p>
+    <h1 class="hero-title reveal">
+      <span class="line" data-i18n="hero.title1">Design de produto</span>
+      <span class="line line--muted" data-i18n="hero.title2">com mão no código.</span>
+    </h1>
+    <p class="hero-lead reveal" data-i18n="hero.lead">
+      Sou Caio, designer de produto (UI/UX) em transição para Design Engineering.
+      Desenho interfaces que resolvem problemas reais — e agora também as construo.
+    </p>
+    <div class="hero-cta reveal">
+      <a href="#projetos" class="btn btn--primary" data-i18n="hero.ctaWork">Ver projetos</a>
+      <a href="#contato" class="btn btn--ghost" data-i18n="hero.ctaTalk">Vamos conversar</a>
+    </div>
+  </div>
+
+  <a href="#projetos" class="scroll-hint" aria-hidden="true">
+    <span class="scroll-line"></span>
+  </a>
+</section>
+
+<!-- ============ PROJETOS ============ -->
+<section class="section" id="projetos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">01</span>
+      <h2 class="section-title" data-i18n="work.title">Projetos</h2>
+      <p class="section-sub" data-i18n="work.sub">Seleção de trabalhos de produto, interface e design gráfico.</p>
+    </div>
+
+    <div class="filters reveal" role="tablist" aria-label="Filtrar projetos">
+      <button class="filter is-active" data-filter="all"     role="tab" data-i18n="work.filterAll">Todos</button>
+      <button class="filter" data-filter="ux"      role="tab" data-i18n="work.filterUx">UX &amp; Produto</button>
+      <button class="filter" data-filter="graphic" role="tab" data-i18n="work.filterGraphic">Design Gráfico</button>
+    </div>
+
+    <div class="grid" id="projectGrid"></div>
+  </div>
+</section>
+
+<!-- ============ SOBRE MIM ============ -->
+<section class="section section--about" id="sobre">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">02</span>
+      <h2 class="section-title" data-i18n="about.title">Sobre mim</h2>
+    </div>
+
+    <!-- Apresentação com a foto dentro da frase.
+         A imagem fica FORA de qualquer elemento com data-i18n, senão a troca
+         de idioma (que reescreve o textContent) apagaria a foto. -->
+    <p class="about-hello reveal">
+      <span data-i18n="about.helloPre">Sou o</span>
+      <img class="about-avatar" src="assets/about/caio.jpg" alt="Caio Torres" width="360" height="360" />
+      <span class="about-hello-name">Caio Torres</span><span data-i18n="about.helloPost">, designer de produto aprendendo a construir o que desenha.</span>
+    </p>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="about-lead" data-i18n="about.p1">
+          Gosto da parte menos glamourosa do trabalho: entender o problema antes de
+          desenhar a tela. É onde a maioria das decisões boas acontece.
+        </p>
+        <p data-i18n="about.p2">
+          Hoje estou me especializando em Design Engineering — quero encurtar a distância
+          entre o que eu desenho no Figma e o que chega no navegador. Este site, aliás,
+          é o primeiro projeto dessa fase: HTML, CSS e JavaScript escritos do zero.
+        </p>
+        <p data-i18n="about.p3">
+          Trabalho bem em contextos onde design e engenharia se conversam de perto, e
+          procuro times que tratem interface como parte do produto, não como acabamento.
+        </p>
+      </div>
+
+      <aside class="about-side reveal">
+        <div class="skill-block">
+          <h3 class="skill-title" data-i18n="about.designTitle">Design</h3>
+          <ul class="tag-list">
+            <li>Figma</li><li>UI Design</li><li>UX Research</li>
+            <li>Design System</li><li>Prototipagem</li><li>Photoshop</li><li>Illustrator</li>
+          </ul>
+        </div>
+        <div class="skill-block">
+          <h3 class="skill-title" data-i18n="about.codeTitle">Tech</h3>
+          <ul class="tag-list">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>VS Code</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Dois cards pessoais: playlist e onde eu moro. -->
+    <div class="about-cards">
+
+      <a class="about-card about-card--playlist reveal"
+         href="https://open.spotify.com/playlist/37i9dQZF1CL0CvMXubHOdw?si=5kqSi2DySyySdpJ1xg80mA"
+         target="_blank" rel="noopener">
+        <span class="card-chip" data-i18n="about.playlistChip">Minha playlist</span>
+
+        <div class="albums" aria-hidden="true">
+          <img src="assets/about/album-1.jpg" alt="" loading="lazy" />
+          <img src="assets/about/album-3.jpg" alt="" loading="lazy" />
+          <img src="assets/about/album-2.jpg" alt="" loading="lazy" />
+        </div>
+
+        <div class="about-card-foot">
+          <span class="about-card-title">Caio&#39;s Playlist</span>
+          <span class="about-card-cta">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+              <path fill="#1ed760" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.586 14.424a.624.624 0 0 1-.857.207c-2.348-1.435-5.304-1.76-8.785-.964a.623.623 0 1 1-.277-1.215c3.809-.871 7.077-.496 9.712 1.115a.623.623 0 0 1 .207.857zm1.223-2.722a.78.78 0 0 1-1.072.257c-2.687-1.652-6.786-2.131-9.965-1.166a.78.78 0 1 1-.452-1.492c3.632-1.102 8.147-.568 11.234 1.329a.78.78 0 0 1 .255 1.072zm.105-2.835C14.692 8.95 9.375 8.775 6.298 9.71a.935.935 0 1 1-.543-1.79c3.532-1.072 9.404-.865 13.115 1.338a.936.936 0 0 1-.956 1.609z"/>
+            </svg>
+            <span data-i18n="about.playlistCta">Ouvir no Spotify</span>
+          </span>
+        </div>
+      </a>
+
+      <div class="about-card about-card--map reveal">
+        <span class="card-chip" data-i18n="about.mapChip">Mapa</span>
+
+        <div class="map-frame">
+          <img src="assets/about/mapa-recife.jpg" alt="Mapa de Recife, Pernambuco" loading="lazy" />
+          <span class="map-pin" aria-hidden="true"></span>
+          <span class="map-credit">&copy; OpenStreetMap &middot; CARTO</span>
+        </div>
+
+        <div class="about-card-foot">
+          <span class="about-card-title">Recife</span>
+          <span class="about-card-sub">
+            <span data-i18n="about.mapPlace">Pernambuco, Brasil</span>
+            <span class="dot">&middot;</span>
+            <time id="localTime">--:--</time>
+            <span data-i18n="about.mapLocal">no meu relógio</span>
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section class="section section--contact" id="contato">
+  <div class="wrap contact-inner">
+    <span class="section-num reveal">03</span>
+    <h2 class="contact-title reveal" data-i18n="contact.title">Vamos construir algo juntos.</h2>
+    <p class="contact-sub reveal" data-i18n="contact.sub">Aberto a oportunidades de product design e design engineering.</p>
+    <a href="mailto:caioctaraujo@gmail.com" class="contact-mail reveal">caioctaraujo@gmail.com</a>
+    <ul class="social reveal">
+      <li><a href="https://www.behance.net/caiocsartorres" target="_blank" rel="noopener">Behance</a></li>
+      <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="year"></span> Caio Torres</span>
+    <span data-i18n="footer.built">Feito à mão com HTML, CSS e JavaScript.</span>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

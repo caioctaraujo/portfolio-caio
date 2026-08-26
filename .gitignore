@@ -1,0 +1,12 @@
+# arquivos do macOS e de edição
+.DS_Store
+*.bak
+*.bak2
+
+# rascunhos e exports brutos que não fazem parte do site publicado
+_to_delete/
+_preview.html
+Arce Technology (21)/
+Pagina inicial Portfolio/
+Protótipo de média fidelidade - TCC/
+Sobre mim portfolio/

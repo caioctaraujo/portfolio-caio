@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Case — Caio Torres</title>
+<meta name="description" content="Estudo de caso — portfólio de Caio Torres." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%237c5cff'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-case">
+
+<header class="site-header is-stuck" id="header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="Caio Torres — início">
+      <span class="brand-mark"></span>
+      <span class="brand-text">Caio Torres</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="index.html#inicio"  class="nav-link" data-i18n="nav.home">Início</a>
+      <a href="index.html#projetos" class="nav-link is-active" data-i18n="nav.work">Projetos</a>
+      <a href="index.html#sobre"   class="nav-link" data-i18n="nav.about">Sobre mim</a>
+      <a href="index.html#contato" class="nav-link nav-link--cta" data-i18n="nav.contact">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Alternar idioma">
+        <span class="lang-opt" data-lang="pt">PT</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-opt" data-lang="en">EN</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="caseRoot"><!-- montado por js/case.js --></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="year"></span> Caio Torres</span>
+    <span data-i18n="footer.built">Feito à mão com HTML, CSS e JavaScript.</span>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/cases.js"></script>
+<script src="js/case.js"></script>
+</body>
+</html>
