@@ -10,3 +10,12 @@ Arce Technology (21)/
 Pagina inicial Portfolio/
 Protótipo de média fidelidade - TCC/
 Sobre mim portfolio/
+
+# backups locais das refatorações (o histórico do git já é o backup)
+*.antes-*
+
+# rascunho pessoal, não faz parte do site
+LINKEDIN-para-colar.md
+
+# pastas de origem que chegaram com nome diferente do previsto
+Pagina inicial/

@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<script>
+  /* Aplica o tema salvo antes de pintar a tela, para não piscar. */
+  (function () {
+    try {
+      var t = localStorage.getItem('ct-theme');
+      document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+    } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
+  })();
+</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Case — Caio Torres</title>
@@ -28,6 +37,17 @@
     </nav>
 
     <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Ativar tema claro" title="Tema claro">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2" fill="currentColor"/>
+          <g stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M12 2.6v2.4M12 19v2.4M21.4 12H19M5 12H2.6M18.7 5.3l-1.7 1.7M7 17l-1.7 1.7M18.7 18.7L17 17M7 7 5.3 5.3"/>
+          </g>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path fill="currentColor" d="M20.7 14.6A8.6 8.6 0 0 1 9.4 3.3a8.7 8.7 0 1 0 11.3 11.3z"/>
+        </svg>
+      </button>
       <button class="lang-toggle" id="langToggle" type="button" aria-label="Alternar idioma">
         <span class="lang-opt" data-lang="pt">PT</span>
         <span class="lang-sep">/</span>
@@ -49,6 +69,7 @@
   </div>
 </footer>
 
+<script src="js/theme.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/projects.js"></script>
 <script src="js/cases.js"></script>

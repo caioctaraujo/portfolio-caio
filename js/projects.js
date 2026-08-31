@@ -69,12 +69,12 @@ const PROJECTS = [
     pt: {
       title: 'LUCE',
       subtitle: 'App mobile',
-      desc: 'Conceito de app mobile trabalhado do fluxo à interface. Foi o projeto onde comecei a pensar em componentes em vez de telas soltas — cada elemento desenhado para se repetir de forma consistente ao longo da navegação.'
+      desc: 'Conceito de app mobile trabalhado do fluxo à interface. A tela nunca foi a unidade de trabalho: cada elemento nasceu como componente, desenhado para se repetir de forma consistente ao longo da navegação.'
     },
     en: {
       title: 'LUCE',
       subtitle: 'Mobile app',
-      desc: 'A mobile app concept taken from flow to interface. This was the project where I started thinking in components instead of loose screens — every element designed to repeat consistently across the navigation.'
+      desc: 'A mobile app concept taken from flow to interface. The screen was never the unit of work: every element was built as a component, designed to repeat consistently across the navigation.'
     }
   },
   {

@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<script>
+  /* Aplica o tema salvo antes de pintar a tela, para não piscar. */
+  (function () {
+    try {
+      var t = localStorage.getItem('ct-theme');
+      document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+    } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
+  })();
+</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Caio Torres — Product Designer</title>
@@ -29,6 +38,17 @@
     </nav>
 
     <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Ativar tema claro" title="Tema claro">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2" fill="currentColor"/>
+          <g stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M12 2.6v2.4M12 19v2.4M21.4 12H19M5 12H2.6M18.7 5.3l-1.7 1.7M7 17l-1.7 1.7M18.7 18.7L17 17M7 7 5.3 5.3"/>
+          </g>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path fill="currentColor" d="M20.7 14.6A8.6 8.6 0 0 1 9.4 3.3a8.7 8.7 0 1 0 11.3 11.3z"/>
+        </svg>
+      </button>
       <button class="lang-toggle" id="langToggle" type="button" aria-label="Alternar idioma">
         <span class="lang-opt" data-lang="pt">PT</span>
         <span class="lang-sep">/</span>
@@ -45,31 +65,48 @@
 
 <!-- ============ INÍCIO ============ -->
 <section class="hero" id="inicio">
+  <!-- O objeto iridescente é gerado por tools/orb.py, não é imagem de banco.
+       PNG com transparência: serve ao tema claro e ao escuro sem duplicar. -->
   <div class="hero-bg" aria-hidden="true">
-    <div class="glow glow--a"></div>
-    <div class="glow glow--b"></div>
+    <img class="hero-orb" src="assets/home/orb.webp" alt="" width="1378" height="1312" fetchpriority="high" />
     <div class="grain"></div>
   </div>
 
   <div class="wrap hero-inner">
-    <p class="eyebrow reveal" data-i18n="hero.eyebrow">Recife, Brasil — disponível para novos projetos</p>
-    <h1 class="hero-title reveal">
-      <span class="line" data-i18n="hero.title1">Design de produto</span>
-      <span class="line line--muted" data-i18n="hero.title2">com mão no código.</span>
-    </h1>
-    <p class="hero-lead reveal" data-i18n="hero.lead">
-      Sou Caio, designer de produto (UI/UX) em transição para Design Engineering.
-      Desenho interfaces que resolvem problemas reais — e agora também as construo.
+    <p class="eyebrow reveal">
+      <span data-i18n="hero.eyebrow">Design engineer · Recife, Brasil</span>
+      <span class="eyebrow-dot" aria-hidden="true"></span>
+      <span class="eyebrow-stamp">2026</span>
     </p>
+
+    <h1 class="hero-title reveal">
+      <span class="ht-a" data-i18n="hero.t1">Interfaces que</span>
+      <span class="ht-b" data-i18n="hero.t2">resolvem</span>
+      <span class="ht-c" data-i18n="hero.t3">o problema certo.</span>
+    </h1>
+
+    <p class="hero-lead reveal" data-i18n="hero.lead">
+      Desenho produtos digitais e implemento a interface deles. Pesquisa, fluxo,
+      sistema de componentes e código — o caminho inteiro.
+    </p>
+
     <div class="hero-cta reveal">
-      <a href="#projetos" class="btn btn--primary" data-i18n="hero.ctaWork">Ver projetos</a>
-      <a href="#contato" class="btn btn--ghost" data-i18n="hero.ctaTalk">Vamos conversar</a>
+      <a href="#projetos" class="btn btn--primary" data-i18n="hero.ctaWork">Ver o trabalho</a>
+      <a href="#contato" class="btn btn--link">
+        <span class="btn-arrow" aria-hidden="true">&#8594;</span>
+        <span class="btn-label" data-i18n="hero.ctaTalk">Falar comigo</span>
+      </a>
     </div>
+
+    <ul class="hero-disciplines reveal">
+      <li data-i18n="hero.d1">Product Design</li>
+      <li data-i18n="hero.d2">UI &amp; UX</li>
+      <li data-i18n="hero.d3">Design Systems</li>
+      <li data-i18n="hero.d4">Front-end</li>
+    </ul>
   </div>
 
-  <a href="#projetos" class="scroll-hint" aria-hidden="true">
-    <span class="scroll-line"></span>
-  </a>
+  <div class="scroll-hint" aria-hidden="true"><span class="scroll-line"></span></div>
 </section>
 
 <!-- ============ PROJETOS ============ -->
@@ -78,7 +115,7 @@
     <div class="section-head reveal">
       <span class="section-num">01</span>
       <h2 class="section-title" data-i18n="work.title">Projetos</h2>
-      <p class="section-sub" data-i18n="work.sub">Seleção de trabalhos de produto, interface e design gráfico.</p>
+      <p class="section-sub" data-i18n="work.sub">Projetos de produto, interface e design gráfico. Em cada um: o problema, a decisão e o resultado.</p>
     </div>
 
     <div class="filters reveal" role="tablist" aria-label="Filtrar projetos">
@@ -105,23 +142,25 @@
     <p class="about-hello reveal">
       <span data-i18n="about.helloPre">Sou o</span>
       <img class="about-avatar" src="assets/about/caio.jpg" alt="Caio Torres" width="360" height="360" />
-      <span class="about-hello-name">Caio Torres</span><span data-i18n="about.helloPost">, designer de produto aprendendo a construir o que desenha.</span>
+      <span class="about-hello-name">Caio Torres</span><span data-i18n="about.helloPost">, design engineer. Desenho produto, prototipo e entrego a interface em código.</span>
     </p>
 
     <div class="about-grid">
       <div class="about-text reveal">
         <p class="about-lead" data-i18n="about.p1">
-          Gosto da parte menos glamourosa do trabalho: entender o problema antes de
-          desenhar a tela. É onde a maioria das decisões boas acontece.
+          A maior parte das decisões boas acontece antes da primeira tela.
+          Por isso eu começo pelo problema, não pelo layout.
         </p>
         <p data-i18n="about.p2">
-          Hoje estou me especializando em Design Engineering — quero encurtar a distância
-          entre o que eu desenho no Figma e o que chega no navegador. Este site, aliás,
-          é o primeiro projeto dessa fase: HTML, CSS e JavaScript escritos do zero.
+          Atuo na fronteira entre produto e engenharia: pesquisa e fluxo de um lado,
+          sistema de componentes e implementação do outro. Desenhar e construir a mesma
+          coisa encurta a distância entre a decisão e o que chega na tela. Este site é
+          um exemplo — o design e o código são meus.
         </p>
         <p data-i18n="about.p3">
-          Trabalho bem em contextos onde design e engenharia se conversam de perto, e
-          procuro times que tratem interface como parte do produto, não como acabamento.
+          Procuro times que tratem interface como parte do produto, não como acabamento.
+          Formado em design pela CESAR School. Baseado em Recife, disponível para remoto
+          e aberto a mudança.
         </p>
       </div>
 
@@ -146,7 +185,7 @@
     <div class="about-cards">
 
       <a class="about-card about-card--playlist reveal"
-         href="https://open.spotify.com/playlist/37i9dQZF1CL0CvMXubHOdw?si=5kqSi2DySyySdpJ1xg80mA"
+         href="https://open.spotify.com/playlist/6UCVd2qNEst5lzroZImynB?si=prBkPBBIRXCfqpF6px-M_g"
          target="_blank" rel="noopener">
         <span class="card-chip" data-i18n="about.playlistChip">Minha playlist</span>
 
@@ -171,7 +210,8 @@
         <span class="card-chip" data-i18n="about.mapChip">Mapa</span>
 
         <div class="map-frame">
-          <img src="assets/about/mapa-recife.jpg" alt="Mapa de Recife, Pernambuco" loading="lazy" />
+          <img class="map-dark" src="assets/about/mapa-recife.jpg" alt="Mapa de Recife, Pernambuco" loading="lazy" />
+          <img class="map-light" src="assets/about/mapa-recife-claro.jpg" alt="" loading="lazy" />
           <span class="map-pin" aria-hidden="true"></span>
           <span class="map-credit">&copy; OpenStreetMap &middot; CARTO</span>
         </div>
@@ -195,13 +235,15 @@
 <section class="section section--contact" id="contato">
   <div class="wrap contact-inner">
     <span class="section-num reveal">03</span>
-    <h2 class="contact-title reveal" data-i18n="contact.title">Vamos construir algo juntos.</h2>
-    <p class="contact-sub reveal" data-i18n="contact.sub">Aberto a oportunidades de product design e design engineering.</p>
+    <h2 class="contact-title reveal">
+      <span data-i18n="contact.title1">Vamos trabalhar</span>
+      <span class="ct-strong" data-i18n="contact.title2">juntos.</span>
+    </h2>
+    <p class="contact-sub reveal" data-i18n="contact.sub">Recife, Brasil. Disponível para trabalho remoto e aberto a mudança. Inglês em nível B2.</p>
     <a href="mailto:caioctaraujo@gmail.com" class="contact-mail reveal">caioctaraujo@gmail.com</a>
     <ul class="social reveal">
       <li><a href="https://www.behance.net/caiocsartorres" target="_blank" rel="noopener">Behance</a></li>
-      <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.linkedin.com/in/caio-torres-0a9477214/" target="_blank" rel="noopener">LinkedIn</a></li>
     </ul>
   </div>
 </section>
@@ -211,12 +253,14 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <span>© <span id="year"></span> Caio Torres</span>
-    <span data-i18n="footer.built">Feito à mão com HTML, CSS e JavaScript.</span>
+    <span data-i18n="footer.built">Desenhado e construído por Caio Torres — HTML, CSS e JavaScript, sem framework.</span>
   </div>
 </footer>
 
+<script src="js/theme.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/projects.js"></script>
 <script src="js/main.js"></script>
+<script src="js/orb.js"></script>
 </body>
 </html>
