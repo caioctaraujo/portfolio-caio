@@ -244,6 +244,20 @@ o brilho extra do início mora em `.hero::before`, mascarado para zerar
 antes da borda de baixo. Não devolva `background` ao `.hero`: a emenda
 volta, e ela não se resolve com ajuste fino de cor.
 
+**Não existe mais grão.** Ele era a segunda metade da mesma emenda, e a
+mais teimosa: o `.grain` vivia dentro do `.hero-bg`, então cobria só a
+primeira dobra e levantava aquele trecho em ~3,7 pontos de luminância
+contra o resto da página. Terminava junto com o `.hero`, num degrau
+horizontal. A regra segue comentada no `style.css` de propósito. Se
+alguém devolver o grão, ele tem que cobrir a página inteira (`position:
+fixed` na viewport, atrás do conteúdo), nunca uma seção só.
+
+Erro meu que vale registrar, para não repetir: quando fui medir essa
+emenda, desliguei o grão no script de medição para "limpar" a leitura, e
+com isso desliguei justamente a causa. O degrau deu zero e eu dei o
+problema por resolvido. **Medida de fundo se faz com a página exatamente
+como ela vai ao ar**, sem CSS de teste por cima.
+
 O tema claro desliga tudo isso **por token** (`--amb-*: transparent`,
 `--hero-topo: var(--hero-bg)`), não por regra separada. É o que mantém
 `body` e `.hero` escritos uma vez só e a promessa do topo do arquivo de

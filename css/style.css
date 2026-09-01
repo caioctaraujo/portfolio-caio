@@ -62,7 +62,6 @@
   --overlay:       rgba(8,7,13,.72);  /* cabeçalho ao rolar */
   --overlay-solid: rgba(8,7,13,.96);  /* menu mobile aberto */
   --scrim:         rgba(5,4,9,.55);   /* etiqueta sobre imagem */
-  --grain-op:      .05;
   --media-bg:      linear-gradient(135deg, #14131d, #0a090f);
   --vignette:      rgba(16,15,22,.72);
 
@@ -186,7 +185,6 @@
   --overlay:       rgba(251,251,253,.78);
   --overlay-solid: rgba(251,251,253,.97);
   --scrim:         rgba(255,255,255,.72);
-  --grain-op:      .035;
   --media-bg:      linear-gradient(135deg, #ececf2, #f7f7fa);
   --vignette:      rgba(244,244,248,.72);
 
@@ -530,12 +528,21 @@ button {
   to { transform: translate3d(-7vw, -6vh, 0) scale(1.1); }
 }
 
-/* textura sutil por cima do preto */
+/* O grão saiu da página.
+   Ele cobria só o .hero (ficava dentro do .hero-bg), e a textura
+   levantava aquele trecho em ~3,7 pontos de luminância contra o resto.
+   Como ele terminava junto com a primeira dobra, o resultado era um
+   degrau horizontal: a primeira tela lia como mais opaca que o resto.
+
+   A regra fica aqui, sem uso, porque o erro é fácil de repetir. Se um
+   dia o grão voltar, ele precisa cobrir a página inteira (position:
+   fixed na viewport, atrás do conteúdo), nunca uma seção só.
 .grain {
   position: absolute; inset: 0;
   opacity: var(--grain-op);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-image: url(...ruído em SVG...);
 }
+*/
 
 .hero-inner {
   position: relative;
