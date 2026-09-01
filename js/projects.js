@@ -20,7 +20,7 @@ const PROJECTS = [
     en: {
       title: 'Sports++',
       subtitle: 'Sports app prototype',
-      desc: 'An app for following championships without the noise of traditional sports portals. The challenge was ranking a lot of information (matches, standings, stats) on a small screen without anything feeling secondary. Interactive prototype built in Figma.'
+      desc: 'An app for keeping up with a season without the clutter of the usual sports apps. The hard part was getting a lot at once, matches, standings, stats, into a clear order on a small screen, with nothing reading as an afterthought. Clickable prototype built in Figma.'
     }
   },
   {
@@ -37,8 +37,8 @@ const PROJECTS = [
     },
     en: {
       title: 'Arce Technology',
-      subtitle: 'Company website for broadcast and IP video',
-      desc: 'A website for a company running live IP video transport across Brazil and LatAm. The problem was never aesthetics: it was translating invisible infrastructure (SD-WAN, link bonding, contribution and distribution) for the person who signs the contract and is not an engineer. Six pages, five partner brands, one system.'
+      subtitle: 'Broadcast and IP video website',
+      desc: 'A website for a company moving live video over IP across Brazil and Latin America. Looks were never the problem. The problem was explaining infrastructure nobody can see, SD-WAN, link bonding, contribution and distribution, to the person signing the contract, who is not an engineer. Six pages, five partner brands, one system.'
     }
   },
   {
@@ -55,8 +55,8 @@ const PROJECTS = [
     },
     en: {
       title: 'Dinova',
-      subtitle: 'Landing page for digital marketing',
-      desc: 'Landing page for a digital marketing agency. The whole page was organised around one question: how fast does a visitor understand what Dinova does and why they should trust it? Social proof and CTA show up early, without pushing.'
+      subtitle: 'Digital marketing landing page',
+      desc: 'A landing page for a digital marketing agency, built around one question: how fast does a visitor get what Dinova does and why to trust them? Proof and the call to action land early, without the hard sell.'
     }
   },
   {
@@ -74,7 +74,7 @@ const PROJECTS = [
     en: {
       title: 'LUCE',
       subtitle: 'Mobile app',
-      desc: 'A mobile app concept taken from flow to interface. The screen was never the unit of work: every element was built as a component, designed to repeat consistently across the navigation.'
+      desc: 'A mobile app concept carried from flow to interface. The screen was never the unit of work. Every element started as a component, built to behave the same way everywhere it shows up.'
     }
   },
   {
@@ -92,7 +92,7 @@ const PROJECTS = [
     en: {
       title: 'Lollapalooza',
       subtitle: 'Concept poster',
-      desc: 'A concept poster for the festival. A lineup is really a typographic hierarchy problem: headliners have to shout, smaller names still have to exist, and the whole thing has to read as one piece.'
+      desc: 'A concept poster for the festival. A lineup is a typographic hierarchy problem wearing a costume: headliners have to shout, the smaller names still have to be readable, and the whole thing has to hold together as one piece.'
     }
   },
   {
@@ -108,9 +108,9 @@ const PROJECTS = [
       desc: 'Infográfico sobre coleta seletiva. O objetivo era que alguém entendesse o processo inteiro sem ler um parágrafo. Cor, ícone e fluxo fazem o trabalho que o texto normalmente faria.'
     },
     en: {
-      title: 'Selective Waste Collection',
+      title: 'Sorting Recyclables',
       subtitle: 'Educational infographic',
-      desc: 'An infographic about selective waste collection. The goal was for someone to understand the whole process without reading a paragraph. Colour, icon and flow do the work text usually does.'
+      desc: 'An infographic about sorting household recycling. The goal was to get the whole process across without asking anyone to read a paragraph. Color, icon, and flow do the work the text usually does.'
     }
   },
   {
@@ -127,8 +127,8 @@ const PROJECTS = [
     },
     en: {
       title: 'LATAM × Qatar Airways',
-      subtitle: 'Concept advertising',
-      desc: 'A concept campaign for a partnership between two airlines. The exercise was finding a visual territory that belonged fully to neither brand, yet made sense for both.'
+      subtitle: 'Ad concept',
+      desc: 'A campaign concept for a partnership between two airlines. The exercise was finding visual territory that belonged to neither brand outright and still worked for both.'
     }
   },
   {
@@ -145,8 +145,8 @@ const PROJECTS = [
     },
     en: {
       title: 'Decolar',
-      subtitle: 'Concept advertising',
-      desc: 'An advertising concept for Decolar. The focus here was the promise: sell the destination, not the ticket, with image and copy working together toward the same click.'
+      subtitle: 'Ad concept',
+      desc: 'An ad concept for Decolar. The focus was the promise: sell the destination, not the seat. Image and copy pull toward the same click.'
     }
   },
   {
@@ -164,7 +164,7 @@ const PROJECTS = [
     en: {
       title: 'LeBron James',
       subtitle: 'Career infographic',
-      desc: 'Two decades of a career condensed into one piece. The work here was editing before design: deciding which numbers tell the story and which just take up space.'
+      desc: 'Two decades of a career in one piece. The work was editing before it was design: deciding which numbers tell the story and which ones just take up room.'
     }
   }
 ];

@@ -280,6 +280,32 @@ preferência: dois-pontos quando o que vem depois explica o que veio
 antes; parênteses para lista intercalada; vírgula para aposto curto; e
 ponto final quando a oração aguenta virar frase.
 
+**O inglês não é tradução.** Ele era, e o Caio percebeu: soava "ao pé da
+letra". Hoje é uma versão escrita em inglês americano, e ao editar você
+deve editar os dois idiomas com liberdade, nunca traduzir um a partir
+do outro. O que muda na prática:
+
+- **Grafia dos EUA**, sem exceção. O texto tinha "colour",
+  "personalisation", "behaviour", "organised", "standardisation",
+  "optimising", "centre". Britânico num portfólio que mira os EUA é
+  ruído.
+- **Vírgula de série** antes do "and". É o sinal mais barato de texto
+  nativo.
+- **Vocabulário local.** "football" virou "soccer", "fixtures" virou
+  "games", "consultancy" virou "consulting", "portals" virou "apps".
+- **Algumas frases dizem outra coisa.** O português diz "Inglês em nível
+  B2"; num site em inglês, declarar o próprio nível de inglês é
+  exatamente o que entrega o texto como estrangeiro, então lá vira
+  "Portuguese and English". "o caminho inteiro" virou "end to end", que
+  é como se fala disso em produto nos EUA.
+- **Contrações** onde um falante usaria: "That's why", não "That is
+  why".
+
+Uma armadilha: etiquetas soltas no HTML sem `data-i18n` ficam em
+português na versão inglesa. Foi o caso de "Prototipagem" na lista de
+habilidades. A verificação é varrer o `innerText` renderizado em EN
+procurando terminações portuguesas, não confiar no olho.
+
 Comentário de código pode manter travessão: não é texto do site. A
 verificação que importa é `document.body.innerText` das 20 páginas
 renderizadas (10 páginas × 2 idiomas), não um grep no fonte.

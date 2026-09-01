@@ -52,6 +52,9 @@ const I18N = {
     'about.mapLocal': 'no meu relógio',
     'about.designTitle': 'Design',
     'about.codeTitle': 'Tech',
+    /* Única etiqueta de habilidade que muda de idioma; as outras
+       (Figma, UI Design, Photoshop...) são iguais nos dois. */
+    'about.tagProto': 'Prototipagem',
 
     'contact.title1': 'Vamos trabalhar',
     'contact.title2': 'juntos.',
@@ -60,6 +63,12 @@ const I18N = {
     'footer.built': 'Desenhado e construído por Caio Torres. HTML, CSS e JavaScript, sem framework.'
   },
 
+  /* O inglês não é tradução do português: é uma versão escrita em inglês.
+     Isso muda três coisas. A pontuação segue o padrão dos EUA (vírgula
+     de série antes do "and"), as contrações aparecem onde um falante
+     nativo usaria, e algumas frases dizem outra coisa porque o
+     equivalente literal soaria estrangeiro. Ao editar, edite os dois
+     idiomas com essa liberdade, não traduza um a partir do outro. */
   en: {
     'nav.home': 'Home',
     'nav.work': 'Work',
@@ -70,50 +79,58 @@ const I18N = {
     'hero.t1': 'Interfaces that',
     'hero.t2': 'solve',
     'hero.t3': 'the right problem.',
-    'hero.lead': 'I design digital products and build their interfaces. Research, flow, component systems and code: the whole path.',
+    /* "o caminho inteiro" vira "end to end", que é como se fala disso
+       em produto nos EUA. A tradução literal soaria poética demais. */
+    'hero.lead': 'I design digital products and build their interfaces. Research, flows, component systems, and code: end to end.',
     'hero.ctaWork': 'See the work',
-    'hero.ctaTalk': 'Talk to me',
+    'hero.ctaTalk': 'Get in touch',
     'hero.d1': 'Product Design',
     'hero.d2': 'UI & UX',
     'hero.d3': 'Design Systems',
     'hero.d4': 'Front-end',
 
     'work.title': 'Work',
-    'work.sub': 'Product, interface and graphic design work. In each one: the problem, the decision and the outcome.',
+    'work.sub': 'Product, interface, and graphic design. Each one shows the problem, the call I made, and what came of it.',
     'work.filterAll': 'All',
     'work.filterUx': 'UX & Product',
     'work.filterGraphic': 'Graphic Design',
-    'work.view': 'View case',
-    'case.back': 'All projects',
+    'work.view': 'Case study',
+    'case.back': 'All work',
     'case.overview': 'Overview',
     'case.process': 'Process',
     'case.highlights': 'Highlights',
-    'case.gallery': 'The project',
-    'case.learnings': 'What I took from it',
+    'case.gallery': 'The work',
+    'case.learnings': 'Takeaways',
     'case.next': 'Next project',
     'case.behance': 'View on Behance',
-    'case.notfound': 'Case not found.',
-    'case.backHome': 'Back to home',
+    'case.notfound': 'That case is not here.',
+    'case.backHome': 'Back home',
 
-    'about.title': 'About me',
-    'about.p1': 'Most good decisions happen before the first screen. That is why I start with the problem, not the layout.',
-    'about.p2': 'I work at the border between product and engineering: research and flow on one side, component systems and implementation on the other. Designing and building the same thing shortens the distance between the decision and what reaches the screen. This site is one example, with design and code of my own.',
-    'about.p3': 'I look for teams that treat interface as part of the product, not as finishing. Trained in design at CESAR School. Based in Recife, available for remote work and open to relocation.',
+    'about.title': 'About',
+    'about.p1': 'The best decisions get made before the first screen exists. So I start with the problem, not the layout.',
+    'about.p2': 'I work where product meets engineering: research and flows on one side, component systems and implementation on the other. Designing and building the same thing closes the gap between a decision and what actually ships. This site is one example. The design and the code are both mine.',
+    'about.p3': 'I look for teams that treat the interface as part of the product, not as a coat of paint at the end. Design degree from CESAR School. Based in Recife, available for remote work and open to relocation.',
     'about.helloPre': "I'm",
-    'about.helloPost': ', a design engineer. I design product, prototype, and ship the interface in code.',
-    'about.playlistChip': 'My music playlist',
+    'about.helloPost': ', a design engineer. I design the product, prototype it, and ship the interface in code.',
+    /* "On repeat" é o que um site americano escreveria aqui. "My music
+       playlist" é correto e soa a legenda de tradução. */
+    'about.playlistChip': 'On repeat',
     'about.playlistCta': 'Play on Spotify',
-    'about.mapChip': 'Map',
+    'about.mapChip': 'Based in',
     'about.mapPlace': 'Pernambuco, Brazil',
-    'about.mapLocal': 'my local time',
+    'about.mapLocal': 'my time',
     'about.designTitle': 'Design',
     'about.codeTitle': 'Tech',
+    'about.tagProto': 'Prototyping',
 
-    'contact.title1': 'Let\'s work',
-    'contact.title2': 'together.',
-    'contact.sub': 'Recife, Brazil. Available for remote work and open to relocation. B2 English.',
+    'contact.title1': 'Let\'s build',
+    'contact.title2': 'something.',
+    /* O português diz "Inglês em nível B2". Num site em inglês, declarar
+       o próprio nível de inglês é justamente o que entrega que o texto
+       não é nativo, então aqui vira bilinguismo, que é o fato útil. */
+    'contact.sub': 'Recife, Brazil. Available for remote work and open to relocation. Portuguese and English.',
 
-    'footer.built': 'Designed and built by Caio Torres. HTML, CSS and JavaScript, no framework.'
+    'footer.built': 'Designed and built by Caio Torres. HTML, CSS, and JavaScript. No framework.'
   }
 };
 

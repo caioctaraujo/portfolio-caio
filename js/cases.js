@@ -53,28 +53,28 @@ const CASES = {
       ]
     },
     en: {
-      overview: 'Sports++ is a user-centered football streaming platform combining hyper-personalisation and real-time interactivity with an intuitive, fluid interface. The goal is to change how fans consume sports content: moving away from the "channel is on" model toward something that responds to what that specific person wants to watch.',
+      overview: 'Sports++ is a soccer streaming platform built around the person watching. Deep personalization and live interactivity, in an interface that stays out of the way. The goal is to get past the "channel is on" model and land somewhere that actually answers what this particular fan wants to see.',
       challenge: {
         title: 'The challenge',
-        text: 'How do current shortcomings in usability, hyper-personalisation and interactivity across sports streaming platforms affect user engagement and retention, and which UI and UX elements can close those gaps?'
+        text: 'Sports streaming platforms fall short on usability, personalization, and interactivity. How much does that cost them in engagement and retention, and which UI and UX decisions close the gap?'
       },
       process: [
-        { title: 'Research',   text: 'Mapping pain points in existing platforms: what fans look for, where they drop off, and what they never find.' },
-        { title: 'User flow',  text: 'Charting the main paths (watching live, following stats, rewatching plays) before drawing a single screen.' },
-        { title: 'Wireframes', text: 'Low-fidelity structure to solve hierarchy and information density without the distraction of visual design.' },
-        { title: 'UI design',  text: 'A visual system built on accent orange over a dark base, SF Pro typography and reusable components.' },
-        { title: 'Product',    text: 'A navigable, tested prototype covering the full platform flow.' }
+        { title: 'Research',   text: 'Mapping where existing platforms hurt: what fans go looking for, where they give up, and what they never find at all.' },
+        { title: 'User flow',  text: 'Charting the main paths, watching live, following stats, rewatching plays, before drawing a single screen.' },
+        { title: 'Wireframes', text: 'Low fidelity on purpose, to settle hierarchy and density before visual design gets a vote.' },
+        { title: 'UI design',  text: 'A visual system: one orange accent on a dark base, SF Pro, and components meant to be reused.' },
+        { title: 'Product',    text: 'A clickable prototype covering the full flow, put in front of real users.' }
       ],
       highlights: [
-        { title: 'Hyper-personalised experience', text: 'Content assembled from the user’s behaviour, favourite teams and preferred leagues.' },
-        { title: 'Live match stats',              text: 'Real-time possession, shots, cards and more without leaving the broadcast.' },
-        { title: 'Highlights and instant replay', text: 'Save, rewatch and share plays the moment they happen.' },
-        { title: 'User-tested prototype',         text: 'Usability tests focused on clarity, accessibility and interactive performance shaped the final product.' }
+        { title: 'A feed that knows you',   text: 'Content assembled from what you watch, the teams you follow, and the leagues you care about.' },
+        { title: 'Live match stats',        text: 'Possession, shots, cards, and more, without leaving the broadcast.' },
+        { title: 'Instant replay',          text: 'Save, rewatch, and share a play the moment it happens.' },
+        { title: 'Tested, not assumed',     text: 'Usability testing on clarity, accessibility, and responsiveness shaped what shipped.' }
       ],
       learnings: [
-        'Information density is a hierarchy problem, not a space problem: when everything carries the same visual weight, people read none of it.',
-        'Personalisation only works when it is visible. Users need to feel the platform responding to them.',
-        'Testing the prototype changed decisions that looked obvious in Figma and were not in someone else’s hands.'
+        'Density is a hierarchy problem, not a space problem. When everything carries the same weight, people read none of it.',
+        'Personalization only counts when you can see it working. People need to feel the platform answering them.',
+        'Testing killed decisions that looked obvious in Figma and fell apart in someone else\'s hands.'
       ]
     }
   },
@@ -113,25 +113,25 @@ const CASES = {
       ]
     },
     en: {
-      overview: 'A landing page for Dinova, a results-focused digital marketing agency. The whole page was organised around a single question: how fast does a visitor understand what Dinova does and why they should trust it?',
+      overview: 'A landing page for Dinova, a digital marketing agency that sells on results. The whole page is built around one question: how fast does a visitor get what Dinova does and why to trust them?',
       challenge: {
         title: 'The challenge',
-        text: 'Marketing agencies are a market where everyone promises the same thing. The page had to answer three doubts quickly (what you do, who for, and what results you have delivered) before asking anything of the visitor.'
+        text: 'Every marketing agency promises the same thing. The page had to answer three doubts fast, what you do, who you do it for, and what you have actually delivered, before asking the visitor for anything.'
       },
       process: [
-        { title: 'Structure', text: 'Section order driven by the order doubts appear in the visitor’s head, not by the order the agency likes to present itself.' },
-        { title: 'Hierarchy', text: 'One highlight per section. The brand orange appears only where there is a decision to make: button, number, keyword.' },
-        { title: 'Interface', text: 'Dark base for the argument blocks, light blocks for breathing room, and a single form at the end of the path.' }
+        { title: 'Structure', text: 'Sections ordered by the doubts a visitor has, in the order they have them, not by the order the agency likes to introduce itself.' },
+        { title: 'Hierarchy', text: 'One highlight per section. The brand orange only shows up where there is a decision to make: a button, a number, a key word.' },
+        { title: 'Interface', text: 'Dark blocks carry the argument, light blocks give it room to breathe, and one form waits at the end.' }
       ],
       highlights: [
-        { title: 'Who we are',      text: 'Positioning in two short paragraphs, right after the promise at the top.' },
-        { title: 'Six services',    text: 'Websites, social media, paid traffic, visual identity, video production and Google Business Profile, in a scannable grid.' },
-        { title: 'Proof in numbers',text: 'A highlighted results block carrying the numbers the agency uses commercially.' },
-        { title: 'One CTA at a time', text: 'Every section ends in a single action, always the same one: request the free analysis.' }
+        { title: 'Who we are',        text: 'Positioning in two short paragraphs, right under the promise at the top.' },
+        { title: 'Six services',      text: 'Websites, social, paid media, brand identity, video, and Google Business Profile, in a grid you can scan.' },
+        { title: 'Proof in numbers',  text: 'A results block carrying the numbers the sales team already leans on.' },
+        { title: 'One ask at a time', text: 'Every section ends on a single action, and it is always the same one: request the free analysis.' }
       ],
       learnings: [
-        'A landing page is not a company website: each section exists to knock down one specific objection.',
-        'Social proof and numbers work better early than in the footer.'
+        'A landing page is not a company website. Every section is there to knock down one specific objection.',
+        'Proof and numbers do more work near the top than they ever do in the footer.'
       ]
     }
   }
@@ -174,25 +174,25 @@ Object.assign(CASES, {
       ]
     },
     en: {
-      overview: 'LUCE is a mobile app concept for controlling and optimising household electricity use. It was the project where I moved past "drawing screens" into real research: problem, hypotheses, stakeholders, and only then interface.',
+      overview: 'LUCE is a mobile app concept for tracking and cutting household electricity use. It was the project where I stopped drawing screens and started doing research: problem, hypotheses, stakeholders, and only then the interface.',
       challenge: {
         title: 'The problem',
-        text: 'Electricity bills rising while residents have no visibility into where the consumption actually happens. The guiding question: how can we contribute to optimising spend and controlling energy inside the home?'
+        text: 'Bills keep climbing and nobody in the house can see where the power is actually going. The guiding question: how do you give people control over energy use at home?'
       },
       process: [
-        { title: 'Hypotheses',   text: 'Three cuts of the same question: a relational one (consumption vs. resident awareness), a descriptive one (what methods and tools are already used) and a causal one (long-term effects of excessive use).' },
-        { title: 'Stakeholders', text: 'A map of who is affected: residents and bill payers at the centre, surrounded by energy producers, banks, government, environmentalists, small businesses and sector investors.' },
-        { title: 'Prototype',    text: 'A full high-fidelity flow, from onboarding to per-appliance tracking.' },
-        { title: 'Interface',    text: 'A minimalist direction with consistency and standardisation as the rule: same card structure, same spacing, same button pattern throughout.' }
+        { title: 'Hypotheses',   text: 'Three cuts of the same question: a relational one, use against what residents know; a descriptive one, what tools people already reach for; and a causal one, what heavy use costs over time.' },
+        { title: 'Stakeholders', text: 'A map of everyone with skin in it: residents and whoever pays the bill at the center, ringed by utilities, banks, government, environmental groups, small businesses, and investors.' },
+        { title: 'Prototype',    text: 'A full high-fidelity flow, from onboarding through appliance-by-appliance tracking.' },
+        { title: 'Interface',    text: 'A minimal direction with consistency as the rule: same card structure, same spacing, same button, everywhere.' }
       ],
       highlights: [
-        { title: 'Per-appliance usage', text: 'Residents see where the energy is going, not just what it cost at month end.' },
-        { title: 'Support chatbot',     text: 'FAQ and saving tips inside the app, instead of a manual nobody reads.' },
-        { title: 'System before screen', text: 'Components designed to repeat consistently across the navigation.' }
+        { title: 'Usage by appliance',   text: 'People see where the power is going, not just what it cost them at the end of the month.' },
+        { title: 'Support chatbot',      text: 'Answers and savings tips inside the app, instead of a manual nobody opens.' },
+        { title: 'System before screen', text: 'Components built to behave the same way everywhere they show up.' }
       ],
       learnings: [
-        'Starting from hypotheses changes the whole project: without them I would have designed a pretty dashboard answering the wrong question.',
-        'The stakeholder map showed the problem has more sides than the end user, and that showed up in the product.'
+        'Starting from hypotheses changed the whole project. Without them I would have designed a good-looking dashboard that answered the wrong question.',
+        'The stakeholder map showed the problem has more sides than the end user, and the product ended up better for it.'
       ]
     }
   },
@@ -220,13 +220,13 @@ Object.assign(CASES, {
       ]
     },
     en: {
-      overview: 'A concept poster for the festival. A lineup is really a typographic hierarchy problem: headliners have to shout, smaller names still have to exist, and the whole thing has to read as one piece.',
+      overview: 'A concept poster for the festival. A lineup is a typographic hierarchy problem wearing a costume: headliners have to shout, the smaller names still have to be readable, and the whole thing has to hold together as one piece.',
       challenge: {
         title: 'The challenge',
-        text: 'Fitting dozens of names of different importance into a composition that stays legible from across the room and rewards a closer look.'
+        text: 'Fitting dozens of names of wildly different weight into one composition that reads from across the room and still pays off up close.'
       },
       learnings: [
-        'On a festival poster, white space is what separates a lineup from a list.'
+        'On a festival poster, white space is the only thing separating a lineup from a list.'
       ]
     }
   },
@@ -253,13 +253,13 @@ Object.assign(CASES, {
       ]
     },
     en: {
-      overview: 'An infographic about selective waste collection. The goal was for someone to understand the whole process without reading a paragraph. Colour, icon and flow do the work text usually does.',
+      overview: 'An infographic about sorting household recycling. The goal was to get the whole process across without asking anyone to read a paragraph. Color, icon, and flow do the work the text usually does.',
       challenge: {
         title: 'The challenge',
-        text: 'Educational content competes for the attention of people who did not ask to be educated. The piece had to deliver the essentials at a glance and the detail only to whoever stopped.'
+        text: 'Educational content competes for the attention of people who never asked to be educated. The piece had to land the basics at a glance and save the detail for whoever actually stopped.'
       },
       learnings: [
-        'When a subject already has a colour code the audience knows, fighting it costs more than it gains.'
+        'When a subject already has a color code people know, fighting it costs more than it wins.'
       ]
     }
   },
@@ -286,13 +286,13 @@ Object.assign(CASES, {
       ]
     },
     en: {
-      overview: 'A concept campaign for a partnership between two airlines. The exercise was finding a visual territory that belonged fully to neither brand, yet made sense for both.',
+      overview: 'A campaign concept for a partnership between two airlines. The exercise was finding visual territory that belonged to neither brand outright and still worked for both.',
       challenge: {
         title: 'The challenge',
-        text: 'Co-branding is a balance problem: if one brand dominates, the other becomes a sponsor. The piece had to read as one thing.'
+        text: 'Co-branding is a balance problem. Let one brand take over and the other reads as a sponsor. The piece had to look like one idea, not two logos.'
       },
       learnings: [
-        'In a two-brand campaign, the answer usually sits in what they share, not in the sum of both guidelines.'
+        'In a two-brand campaign, the answer is usually in what they share, not in the sum of both style guides.'
       ]
     }
   },
@@ -319,13 +319,13 @@ Object.assign(CASES, {
       ]
     },
     en: {
-      overview: 'An advertising concept for Decolar. The focus was the promise: sell the destination, not the ticket, with image and copy working together toward the same click.',
+      overview: 'An ad concept for Decolar. The focus was the promise: sell the destination, not the seat. Image and copy pull toward the same click.',
       challenge: {
         title: 'The challenge',
-        text: 'Airfare ads usually compete on price. The proposal was to compete on desire and let price be a consequence.'
+        text: 'Airfare ads compete on price. The idea here was to compete on wanting to go, and let price be the footnote.'
       },
       learnings: [
-        'When the image already says the destination, the copy can be short, and it is better for it.'
+        'When the image already says the destination, the copy can be short, and it is better short.'
       ]
     }
   },
@@ -352,13 +352,13 @@ Object.assign(CASES, {
       ]
     },
     en: {
-      overview: 'Two decades of a career condensed into one piece. The work here was editing before design: deciding which numbers tell the story and which just take up space.',
+      overview: 'Two decades of a career in one piece. The work was editing before it was design: deciding which numbers tell the story and which ones just take up room.',
       challenge: {
         title: 'The challenge',
-        text: 'A long career produces too much data. The risk was building a pretty table instead of a narrative.'
+        text: 'A long career generates far too much data. The risk was ending up with a handsome table instead of a story.'
       },
       learnings: [
-        'In data viz, cutting data is a design decision, usually the most important one.'
+        'In data viz, cutting data is a design decision, and usually the most important one.'
       ]
     }
   }
@@ -527,11 +527,11 @@ CASES['sports-plus'].blocks = {
       type: 'steps',
       title: 'Methodology',
       items: [
-        { title: 'Competitive analysis', text: 'Benchmarking YouTube, Twitch, DAZN and Prime Video across three fronts: usability, personalization and interactivity. The goal was finding where all of them fall short at once.' },
+        { title: 'Competitive analysis', text: 'Benchmarking YouTube, Twitch, DAZN, and Prime Video on three fronts: usability, personalization, and interactivity. The point was finding where all four come up short at the same time.' },
         { title: 'Literature review', text: 'Nielsen, Norman and Krug on usability principles; Accenture and Forrester on the expectation of fluidity and control; Böcker and Wenz on real-time contextual interaction.' },
-        { title: 'Journey mapping', text: 'Understanding how fans actually use these platforms today and where they get stuck. The map surfaced recurring friction points and the most direct opportunities.' },
-        { title: 'Prototype development', text: 'Medium fidelity by choice, not by limitation: it validates flow, navigation logic and structure without the weight of visual polish, and it adjusts fast.' },
-        { title: 'Usability testing', text: 'Real tasks drawn from the ideal journey: favorite a match, check live stats, vote in a poll, save a highlight and come back to it later.' }
+        { title: 'Journey mapping', text: 'Understanding how fans actually use these platforms today and where they get stuck. The map surfaced the friction that keeps coming back, and the openings worth taking.' },
+        { title: 'Prototype development', text: 'Medium fidelity on purpose, not for lack of time. It proves out flow, navigation logic, and structure without the weight of visual polish, and it changes fast.' },
+        { title: 'Usability testing', text: 'Real tasks pulled from the ideal journey: favorite a match, check live stats, vote in a poll, save a highlight, and come back to it later.' }
       ]
     },
 
@@ -554,7 +554,7 @@ CASES['sports-plus'].blocks = {
     {
       type: 'swatches',
       title: 'Visual system',
-      text: 'A dark base so match content can breathe, orange as the action color, and a single type family in four weights. Few variables, heavy repetition.',
+      text: 'A dark base so the match can breathe, orange for anything actionable, one type family in four weights. Few variables, used over and over.',
       colors: [
         { name: 'Orange',     hex: '#E2660C' },
         { name: 'Gray',       hex: '#3D3E52' },
@@ -580,25 +580,25 @@ CASES['sports-plus'].blocks = {
           title: 'Highlights',
           src: SP + 's-highlights.jpg',
           frame: true,
-          bullets: ['Clips of key moments', 'Filters by play type, team and competition', 'Save highlights to a personal library', 'Engagement that continues after the final whistle']
+          bullets: ['Clips of key moments', 'Filters by play type, team and competition', 'Save highlights to a personal library', 'Something to come back to after the whistle']
         },
         {
           title: 'Match lobby',
           src: SP + 's-match.jpg',
           frame: true,
-          bullets: ['Real-time data: possession, shots, corners, cards', 'Live polls on performance and substitutions', 'Line-ups and match events in chronological order', 'A clean interface built for fast reading during play', 'Integrated with the live stream, without interrupting it']
+          bullets: ['Real-time data: possession, shots, corners, cards', 'Live polls on performance and substitutions', 'Lineups and match events in order', 'A clean interface built for fast reading during play', 'Integrated with the live stream, without interrupting it']
         },
         {
           title: 'Team lobby',
           src: SP + 's-team.jpg',
           frame: true,
-          bullets: ['Recent match history with results and stats', 'Upcoming fixtures with dates, times and opponents', 'League table with the team current position', 'Season stats: top scorers, assists, cards']
+          bullets: ['Recent match history with results and stats', 'Upcoming games with dates, times, and opponents', 'Standings with the team\'s current spot', 'Season stats: goals, assists, cards']
         },
         {
           title: 'Competition lobby',
           src: SP + 's-competition.jpg',
           frame: true,
-          bullets: ['Standings by group or stage', 'Matchday fixtures with score and status (live, finished, scheduled)', 'Navigation across stages: groups, round of 16, quarters, semis, final', 'Watch button and favorites built in', 'Notifications for upcoming matches']
+          bullets: ['Standings by group or stage', 'Match schedule with score and status: live, final, or upcoming', 'Navigation across stages: groups, round of 16, quarters, semis, final', 'Watch button and favorites built in', 'Notifications for upcoming matches']
         },
         {
           title: 'Collapsible menu',
@@ -610,7 +610,7 @@ CASES['sports-plus'].blocks = {
           title: 'Favorites',
           src: SP + 's-favorites.jpg',
           frame: true,
-          bullets: ['Every saved match in one place', 'Fast access to what matters to that person', 'Real-time notifications with filtering', 'A panel built on declared interest, not on the catalog']
+          bullets: ['Every saved match in one place', 'Fast access to what matters to that person', 'Real-time notifications with filtering', 'A panel built on what the fan said they cared about, not on the catalog']
         }
       ]
     },
@@ -618,7 +618,7 @@ CASES['sports-plus'].blocks = {
     {
       type: 'figure',
       title: 'User testing',
-      text: 'Testing was run to surface usability failures and validate decisions against real experience. Tasks simulated what a fan actually does: favorite a match, check live stats, interact with polls, open highlights, save a play, browse the saved library and return to the favorites screen.',
+      text: 'I ran testing to find where usability broke and to check the decisions against real use. The tasks mirrored what a fan actually does: favorite a match, check live stats, vote in a poll, open highlights, save a play, dig through the saved library, and come back to the favorites screen.',
       src: SP + 'f-tests.jpg',
       caption: 'Usability testing round on the medium-fidelity prototype.'
     },
@@ -627,10 +627,10 @@ CASES['sports-plus'].blocks = {
       type: 'cards',
       title: 'What the solution delivers',
       items: [
-        { title: 'Hyperpersonalized experience', text: 'Content assembled from behavior, teams and preferred leagues, with the user in control of what shows up.' },
-        { title: 'Live match stats',             text: 'Possession, shots, cards and more in real time, without leaving the stream.' },
-        { title: 'Highlights and instant replay', text: 'Save, replay and share key moments the instant they happen.' },
-        { title: 'User-tested prototype',        text: 'Clarity, accessibility and interactive performance validated with users before locking the design.' }
+        { title: 'A feed that knows you',  text: 'Content assembled from what you watch, the teams you follow, and the leagues you care about, with you in control of what shows up.' },
+        { title: 'Live match stats',       text: 'Possession, shots, cards, and more in real time, without leaving the stream.' },
+        { title: 'Instant replay',         text: 'Save, replay, and share a moment the instant it happens.' },
+        { title: 'Tested, not assumed',    text: 'Clarity, accessibility, and responsiveness checked with users before anything got locked.' }
       ]
     },
 
@@ -638,10 +638,10 @@ CASES['sports-plus'].blocks = {
       type: 'list',
       title: 'Next steps',
       items: [
-        'High-fidelity prototype, with visual refinement and realistic interaction simulation.',
-        'Large-scale testing across profiles, ages and levels of digital familiarity.',
-        'Integration with intelligent recommendation systems to deepen personalization.',
-        'Exploring augmented reality and voice interaction for a more immersive experience.'
+        'A high-fidelity prototype, with the visual work finished and interaction that behaves like the real thing.',
+        'Testing at scale, across ages and comfort levels with technology.',
+        'Hooking into recommendation systems to push personalization further.',
+        'Exploring AR and voice, for people who want to be closer to the match.'
       ]
     },
 
@@ -649,8 +649,8 @@ CASES['sports-plus'].blocks = {
       type: 'text',
       title: 'Conclusion',
       body: [
-        'The project proposed a solution to the core challenges users face on football streaming platforms: usability, personalization and interactivity. Through a user-centered methodology (market analysis, journey mapping, a medium-fidelity prototype and usability testing), it validated a more fluid, engaging and personalized experience.',
-        'The takeaway is simple: in a highly competitive market, autonomy and engagement are not interface decoration. They are a retention strategy.'
+        'The project set out to answer the three things fans run into on soccer streaming platforms: usability, personalization, and interactivity. A user-centered process, market analysis, journey mapping, a medium-fidelity prototype, and usability testing, validated an experience that moves better and feels like it belongs to the person using it.',
+        'The takeaway is simple. In a market this crowded, autonomy and engagement are not interface decoration. They are how you keep people.'
       ]
     }
   ]
@@ -709,7 +709,7 @@ CASES['sports-plus'].blocks.pt.splice(4, 0, {
 CASES['sports-plus'].blocks.en.splice(4, 0, {
   type: 'gallery',
   title: 'Entry and account',
-  text: 'There is a whole path before the first match. Landing, login, sign-up, profile selection and settings all follow the same visual system as the rest of the platform: personalization starts here, not later.',
+  text: 'There is a whole path before the first match. Landing, log in, sign up, pick a profile, set things up. All of it runs on the same visual system as the rest of the platform, because personalization starts here, not later.',
   items: [
     { src: SP + 's-landing.jpg',  label: 'Landing page' },
     { src: SP + 's-login.jpg',    label: 'Login' },
@@ -758,15 +758,15 @@ CASES['arce'] = {
   },
 
   en: {
-    overview: 'Arce Technology brings broadcast and live IP video transport to networks, production companies and media operations across Brazil and Latin America. The work was designing the website: a home page explaining the operation, plus five global partner pages (Peplink, Small Pixels, System73, Caton and Sencore), each with its own brand, all inside the same system.',
+    overview: 'Arce Technology moves broadcast and live video over IP for networks, production companies, and media operations across Brazil and Latin America. The job was the website: a home page that explains the operation, plus five global partner pages, Peplink, Small Pixels, System73, Caton, and Sencore, each carrying its own brand inside one system.',
     challenge: {
       title: 'The challenge',
-      text: 'How do you sell infrastructure nobody sees? Broadcast buyers do not decide on a pretty screen: they decide on reliability, proof and proximity. The page had to carry technical density without becoming a datasheet, and hold five partner identities without becoming a catalog.'
+      text: 'How do you sell infrastructure nobody can see? Broadcast buyers do not decide on a good-looking screen. They decide on uptime, proof, and whether someone will pick up the phone. The page had to carry real technical density without turning into a datasheet, and hold five partner identities without turning into a catalog.'
     },
     learnings: [
-      'In technical B2B, clarity beats sophistication. The buyer wants to understand fast what it solves and why to trust it. The rest is decoration.',
-      'A well-considered template saves more time than any improvised component library: five pages came out of the same mold without looking identical.',
-      'Using someone else’s brand inside your own needs a rule. Defining where the partner leads and where Arce leads is what kept the page from becoming a patchwork.'
+      'In technical B2B, clarity beats polish. The buyer wants to know fast what it fixes and why to trust you. The rest is decoration.',
+      'A template you actually thought about saves more time than a component library you improvised. Five pages came out of the same mold without looking like copies.',
+      'Putting somebody else\'s brand inside your own needs a rule. Deciding where the partner leads and where Arce leads is what kept the pages from turning into a patchwork.'
     ]
   },
 
@@ -835,16 +835,16 @@ CASES['arce'] = {
         type: 'cards',
         title: 'Three decisions holding the page together',
         items: [
-          { title: 'Numbers before adjectives', text: 'A PoC in 2 to 4 weeks. Over 70 patents. Up to 80% less CDN load. Every block of copy anchors on a measurement, because that is how this buyer compares vendors.' },
-          { title: 'Illustration instead of photography', text: 'Photos of broadcast gear age fast and every manufacturer uses the same stock shot. Vector illustration in orange and white kept the page original, and cheap to maintain.' },
-          { title: 'One template, five brands', text: 'Partner pages always follow the same structure: logo, one-sentence promise, numbered reasons, proof and CTA. The partner brand appears only at the top; the rest of the territory is Arce.' }
+          { title: 'Numbers before adjectives', text: 'A PoC in two to four weeks. Over 70 patents. Up to 80% less CDN load. Every block of copy anchors to a number, because that is how this buyer compares vendors.' },
+          { title: 'Illustration instead of photography', text: 'Photos of broadcast gear age fast, and every manufacturer is buying the same stock shot anyway. Vector illustration in orange and white kept the page theirs, and cheap to keep up.' },
+          { title: 'One template, five brands', text: 'Partner pages always run the same structure: logo, a one-sentence promise, numbered reasons, proof, and the ask. The partner brand only shows up at the top. The rest of the territory belongs to Arce.' }
         ]
       },
 
       {
         type: 'figure',
         title: 'The home page',
-        text: 'The page follows a sequence of questions, not of sections: what Arce transports, why it is different, how it works, who it works with, what it offers and where it is heading with AI. The form only shows up at the end, after the page has given a reason.',
+        text: 'The page runs on a sequence of questions, not a sequence of sections: what Arce moves, why it is different, how it works, who it works with, what it sells, and where it is going with AI. The form only shows up at the end, once the page has earned it.',
         src: AR + 'a-landing.jpg',
         frame: true,
         caption: 'Arce Technology home'
@@ -858,25 +858,25 @@ CASES['arce'] = {
             title: 'Peplink',
             src: AR + 'a-peplink.jpg',
             frame: true,
-            bullets: ['Secure IP transport for broadcast signals, with SD-WAN and multi-WAN bonding', 'Over 70 patents in SpeedFusion technology: the number opens the list of reasons', 'The Starlink agreement as Authorized Technology Provider, in its own block', 'Closes with the Peplink × Arce engineering certificate: proof of local capability, not a promise']
+            bullets: ['Secure IP transport for broadcast signals, with SD-WAN and multi-WAN bonding', 'Over 70 patents in SpeedFusion technology: the number opens the list of reasons', 'The Starlink agreement as Authorized Technology Provider, in a block of its own', 'Closes with the Peplink × Arce engineering certificate: proof of local capability, not a promise']
           },
           {
             title: 'Caton Technology',
             src: AR + 'a-caton.jpg',
             frame: true,
-            bullets: ['Mission-critical signal transport over the public internet, on the proprietary CTP protocol', 'Six numbered reasons: 24/7 operation, adaptive transport, multipath, SLA, monitoring', 'Ends with a running-text summary, for whoever skipped the list and wants the conclusion']
+            bullets: ['Mission-critical signal transport over the public internet, on their own CTP protocol', 'Six numbered reasons: 24/7 operation, adaptive transport, multipath, SLA, monitoring', 'Ends with a plain-prose summary, for anyone who skipped the list and just wants the takeaway']
           },
           {
             title: 'Sencore',
             src: AR + 'a-sencore.jpg',
             frame: true,
-            bullets: ['Video transmission and delivery hardware, from a brand with over 50 years of history', 'An inverted block mid-page breaks the rhythm and separates product from sales argument', 'Three reasons to buy through Arce: authorized reseller, consultancy and local proximity']
+            bullets: ['Transmission and delivery hardware, from a brand that has been at it over 50 years', 'A flipped block mid-page breaks the rhythm and separates the product from the pitch', 'Three reasons to buy through Arce: authorized reseller, hands-on consulting, and someone in your time zone']
           },
           {
             title: 'Small Pixels',
             src: AR + 'a-smallpixels.jpg',
             frame: true,
-            bullets: ['AI applied to video and image: more resolution on less bandwidth', 'Benefits translated into use cases: VOD, upscaling to 4K, archive restoration', 'Closes by tying the technology back to the client operational cost']
+            bullets: ['AI applied to video and image: more resolution on less bandwidth', 'Benefits translated into use cases: VOD, upscaling to 4K, archive restoration', 'Closes by tying the technology back to what the client actually spends to run it']
           },
           {
             title: 'System73',

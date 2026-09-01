@@ -610,7 +610,11 @@ button {
   font-size: var(--t-5xl);
   font-weight: 400;
   margin-bottom: var(--s-md);
-  max-width: 15ch;
+  /* O `ch` sozinho não bastava: em inglês a primeira linha ficava mais
+     curta que em português e o título avançava por baixo da bolha. O
+     teto em rem é o que garante que ele pare antes dela nos dois
+     idiomas, com três linhas em cada um. */
+  max-width: min(15ch, 46rem);
   letter-spacing: -.045em;
   line-height: .96;
   font-optical-sizing: auto;
