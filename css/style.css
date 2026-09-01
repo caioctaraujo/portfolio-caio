@@ -488,9 +488,10 @@ button {
 .hero-inner > *:not(.hero-title) { max-width: 34rem; }
 
 /* ---------- objeto iridescente ----------
-   Gerado em tools/orb.py. Sangra pela direita de propósito: objeto
-   cortado pela borda parece maior que a tela e dá profundidade, que é
-   o que as duas referências fazem. */
+   A imagem é do Caio; aqui ela é só posicionada. Sangra pela direita de
+   propósito: objeto cortado pela borda parece maior que a tela e dá
+   profundidade. A opacidade fica em 1 — o miolo dela já é transparente,
+   então rebaixar apagava justamente o aro, que é o que se vê. */
 .hero-orb {
   position: absolute;
   top: 50%;
@@ -498,7 +499,6 @@ button {
   width: min(62vw, 700px);
   height: auto;
   transform: translateY(-50%);
-  opacity: .88;
   will-change: transform, filter;
   /* O movimento vem de js/orb.js. Uma animação CSS aqui competiria pela
      mesma propriedade transform e a bolha ficaria travando. */
@@ -913,7 +913,7 @@ button {
     top: 2%;
     right: -34vw;
     width: min(94vw, 520px);
-    opacity: .40;
+    opacity: .55;
     transform: none;
     animation: none;
   }

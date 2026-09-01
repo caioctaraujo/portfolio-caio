@@ -139,48 +139,41 @@ por CSS. Filtrar em CSS sujaria as cores do tile.
 
 ## Início da página
 
-O objeto iridescente é gerado por `tools/orb.py`, não é imagem de banco:
+A bolha é **imagem do Caio**, não é mais gerada aqui. Ele entregou um
+PNG de 4096px (7 MB) e essa é a fonte da verdade; o que o site serve sai
+dela, em `assets/home/`.
 
-```bash
-python3 tools/orb.py assets/home/orb.webp --tamanho 1400 --semente 11
-```
+Duas tentativas minhas foram descartadas por ele, nesta ordem — não
+refaça nenhuma sem que ele peça:
 
-Ele calcula a bolha pixel a pixel a partir da interferência de película
-fina — o fenômeno que dá cor à bolha de sabão real. Trocar `--semente`
-gera outro desenho de manchas.
+1. **`tools/orb.py`**, render procedural em numpy. O script continua no
+   repositório e serve para gerar um `og:image` estático se alguém for
+   fazer isso, mas saiu do início da página.
+2. **Componente de CSS puro** (conic-gradient mascarado no aro, sete
+   camadas). O problema não era nitidez: gradiente cônico borrado gira
+   uniforme e não reproduz a variação irregular da película, então a
+   bolha ficava com cara de disco em rotação.
 
-A referência é foto de bolha de sabão de verdade, não render 3D. O Caio
-já recusou duas versões: uma com borda grossa e psicodélica, outra sem
-cor nenhuma. O alvo é o meio-termo — pastel visível, contorno fino.
-Cinco coisas seguram isso e são fáceis de estragar:
+O processamento da imagem, que é onde ainda tem decisão técnica:
 
-- **`HUE_MIN`/`HUE_MAX` prendem o matiz na faixa ciano→azul→violeta.**
-  Solta, a película passa por amarelo e verde-oliva, e era isso que o
-  Caio chamou de miolo "amarelado". A onda triangular na conversão
-  evita a costura que o wrap de matiz cria ao dar a volta em 1.0.
-- **A saturação cresce com o Fresnel** (`sat * (0.48 + 0.52*fresnel)`):
-  cor no aro, quase branco no miolo. É o que dá a leitura limpa. Zerar
-  essa modulação devolve a nuvem cinza-esverdeada no centro.
-- **Piso de alfa 0.14.** Bolha de verdade seria mais transparente, mas
-  sobre fundo preto ela some e lê como "apagada". Esse valor é o
-  meio-termo já validado com o Caio — abaixo dele o miolo escurece,
-  acima ele fica leitoso no tema claro.
-- **`SATURACAO = 0.90`** com base clara `[0.80, 0.80, 0.82]`: a cor
-  oscila em torno do branco. Acima de ~1.4 vira neon.
-- **O reflexo puxa a cor para o branco** (`cor * (1-k) + k`), não soma
-  por cima. Somar deixava um véu amarelado no miolo, onde a película é
-  esverdeada.
-- **Ela não é círculo.** O `deform` tem uma harmônica de 1ª ordem que
-  desloca o contorno para um ovo levemente inclinado, mais três
-  harmônicas menores. Zerar a de 1ª ordem devolve a esfera perfeita;
-  passar de ~0.06 vira batata.
-- **O domain warping** (`deformar()`) é o que produz as faixas
-  marmorizadas. Sem ele as manchas ficam redondas e artificiais.
+- **AVIF primeiro, WebP de reserva.** Em gradiente suave com alfa o AVIF
+  custa quase metade: 227 KB contra 397 KB na mesma largura. O
+  `<picture>` serve AVIF a quem lê e WebP ao resto.
+- **O alfa não pode ser comprimido com perda.** `alpha_quality=60` corta
+  o arquivo pela metade e produz serrilhado visível no aro — que é
+  justamente onde a bolha se resolve, já que o miolo é transparente.
+  Comparei lado a lado; não vale.
+- **Três larguras** (900 / 1300 / 1800) com `sizes` copiando o CSS real,
+  inclusive o `min(94vw, 520px)` do celular. Sem isso o celular em DPR 3
+  baixa o arquivo de desktop.
+- **A margem transparente foi cortada** (bbox em alfa > 2) antes de
+  redimensionar: ela não pinta nada e só pesa.
+- **`opacity` do `.hero-orb` é 1 no desktop.** O miolo da imagem já é
+  transparente; rebaixar apagava o aro, que é a única coisa que se vê.
+  No celular vai a .55, por legibilidade do texto.
 
-WebP com alfa (~130 KB contra 1,3 MB do mesmo desenho em PNG), então
-serve aos dois temas com um arquivo só. Ao regerar, o crop do bbox muda
-o tamanho em alguns pixels — atualize `width`/`height` do `.hero-orb`
-no `index.html` junto, senão o layout pula no carregamento.
+Ao trocar a imagem, regere as três larguras nos dois formatos e atualize
+`width`/`height` do `<img>` junto, senão o layout pula no carregamento.
 
 ## Tipografia
 

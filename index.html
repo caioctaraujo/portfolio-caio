@@ -65,10 +65,29 @@
 
 <!-- ============ INÍCIO ============ -->
 <section class="hero" id="inicio">
-  <!-- O objeto iridescente é gerado por tools/orb.py, não é imagem de banco.
-       PNG com transparência: serve ao tema claro e ao escuro sem duplicar. -->
+  <!-- Bolha do Caio, reprocessada a partir do PNG de 4096px (7 MB).
+       AVIF primeiro: em gradiente suave com alfa ele custa metade do WebP
+       pelo mesmo resultado — 227 KB contra 397 KB. O WebP fica de reserva
+       para quem não lê AVIF. Duas larguras, porque celular não precisa
+       carregar o arquivo de desktop.
+       O alfa NÃO pode ser comprimido com perda: testei alpha_quality=60,
+       cai pela metade e aparece serrilhado no aro, que é justamente onde
+       a bolha se resolve. -->
   <div class="hero-bg" aria-hidden="true">
-    <img class="hero-orb" src="assets/home/orb.webp" alt="" width="1378" height="1312" fetchpriority="high" />
+    <picture>
+      <source type="image/avif"
+              srcset="assets/home/orb-900.avif 900w,
+                      assets/home/orb-1300.avif 1300w,
+                      assets/home/orb.avif 1800w"
+              sizes="(max-width: 900px) min(94vw, 520px), min(62vw, 700px)" />
+      <source type="image/webp"
+              srcset="assets/home/orb-900.webp 900w,
+                      assets/home/orb-1300.webp 1300w,
+                      assets/home/orb.webp 1400w"
+              sizes="(max-width: 900px) min(94vw, 520px), min(62vw, 700px)" />
+      <img class="hero-orb" src="assets/home/orb.webp" alt=""
+           width="1800" height="1792" fetchpriority="high" decoding="async" />
+    </picture>
     <div class="grain"></div>
   </div>
 
