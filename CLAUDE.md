@@ -219,6 +219,34 @@ Não devolva uma `animation` de keyframes para `.hero-orb`: as duas
 competiriam pela mesma propriedade `transform` e a bolha travaria.
 `prefers-reduced-motion` desliga tudo; abaixo de 901px o script não roda.
 
+## Fundo do tema escuro
+
+O fundo **não é preto puro** e isso é decisão, não descuido. `--bg` está
+em `#08070d`: luminosidade 3,3% com matiz 262. Preto absoluto some
+contra a moldura da tela e a página vira um buraco.
+
+Duas coisas foram calibradas junto com o Caio e uma delas custou três
+rodadas, então registre o aprendizado: **matiz e intensidade são
+controles independentes.** A cor decide a temperatura, o alfa decide a
+dose. Ele recusou 262 forte demais duas vezes, depois recusou uma versão
+ameixa (matiz ~318) que estava na dose certa mas quente demais. O
+resultado é 262 com os alfas da versão ameixa. Para afinar, **mexa nos
+alfas** (`--amb-a`, `--amb-b`, `--hero-a`, `--hero-b`), não nas cores.
+
+A luz ambiente vive em `body` com `background-attachment: fixed`, porque
+a página tem mais de 5.000px e com `scroll` o gradiente esticaria pelo
+documento inteiro e sumiria.
+
+O tema claro desliga tudo isso **por token** (`--amb-*: transparent`,
+`--hero-topo: var(--hero-bg)`), não por regra separada. É o que mantém
+`body` e `.hero` escritos uma vez só e a promessa do topo do arquivo de
+pé: nenhuma regra escreve cor literal.
+
+`--text-dim` é `#7a7883` e não pode escurecer: ele dá 4,6:1 sobre o
+`--bg`, e o valor antigo (`#6a6a76`) dava 3,8:1 — abaixo do mínimo de
+4,5:1 da WCAG para texto pequeno, que é exatamente onde este token é
+usado.
+
 ## Voz do texto
 
 O Caio já reprovou duas coisas: linguagem que fala do que ele está
