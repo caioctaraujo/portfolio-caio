@@ -11,16 +11,12 @@ const I18N = {
     'nav.contact': 'Contato',
 
     'hero.eyebrow': 'Design engineer · Recife, Brasil',
-    'hero.t1': 'Interfaces que',
-    'hero.t2': 'resolvem',
-    'hero.t3': 'o problema certo.',
-    'hero.lead': 'Desenho produtos digitais e implemento a interface deles. Pesquisa, fluxo, sistema de componentes e código: o caminho inteiro.',
+    'hero.t1': 'Design',
+    'hero.t2': 'que faz sentido,',
+    'hero.t3': 'do problema ao código.',
+    'hero.lead': 'Desenho produto e escrevo o código dele.',
     'hero.ctaWork': 'Ver o trabalho',
     'hero.ctaTalk': 'Falar comigo',
-    'hero.d1': 'Product Design',
-    'hero.d2': 'UI & UX',
-    'hero.d3': 'Design Systems',
-    'hero.d4': 'Front-end',
 
     'work.title': 'Projetos',
     'work.sub': 'Projetos de produto, interface e design gráfico. Em cada um: o problema, a decisão e o resultado.',
@@ -76,18 +72,12 @@ const I18N = {
     'nav.contact': 'Contact',
 
     'hero.eyebrow': 'Design engineer · Recife, Brazil',
-    'hero.t1': 'Interfaces that',
-    'hero.t2': 'solve',
-    'hero.t3': 'the right problem.',
-    /* "o caminho inteiro" vira "end to end", que é como se fala disso
-       em produto nos EUA. A tradução literal soaria poética demais. */
-    'hero.lead': 'I design digital products and build their interfaces. Research, flows, component systems, and code: end to end.',
+    'hero.t1': 'Design',
+    'hero.t2': 'that makes sense,',
+    'hero.t3': 'from problem to code.',
+    'hero.lead': 'I design the product and write its code.',
     'hero.ctaWork': 'See the work',
     'hero.ctaTalk': 'Get in touch',
-    'hero.d1': 'Product Design',
-    'hero.d2': 'UI & UX',
-    'hero.d3': 'Design Systems',
-    'hero.d4': 'Front-end',
 
     'work.title': 'Work',
     'work.sub': 'Product, interface, and graphic design. Each one shows the problem, the call I made, and what came of it.',

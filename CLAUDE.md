@@ -286,6 +286,21 @@ Três regras que os textos atuais seguem:
   do terceiro parágrafo do "sobre" — abrindo, o texto lê como currículo
   de recém-formado.
 
+**O início é curto de propósito.** Ele já teve título de cinco palavras,
+parágrafo de três linhas e uma lista de quatro disciplinas embaixo. O
+Caio cortou os três: achava que focava demais em interface e que tinha
+texto demais. Hoje a primeira dobra tem olho, título, uma frase e dois
+botões. Antes de acrescentar qualquer coisa ali, lembre que ela foi
+esvaziada de propósito.
+
+O título é `--t-4xl` (72px), um degrau abaixo do topo da escala: com a
+frase curta, o corpo maior empurrava para quatro linhas e a dobra ficava
+pesada, que é o oposto do que a frase curta procura. A largura é
+`44rem`, em rem e não em ch, porque `ch` depende da largura do caractere
+e cada idioma quebrava num ponto diferente. Com `text-wrap: balance`,
+fecha em duas linhas em português e três em inglês, sem viúva e sem
+encostar na bolha.
+
 **Sem travessões em texto visível.** O Caio pediu para tirar todos, por
 serem marca registrada de texto de IA, e a decisão vale para o que for
 escrito daqui em diante nos dois idiomas. Não basta trocar o caractere:

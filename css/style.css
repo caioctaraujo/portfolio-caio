@@ -322,6 +322,9 @@ button {
   flex: none;
 }
 .eyebrow-stamp { color: var(--text-dim); }
+/* O ponto e o ano viajam juntos: soltos, o ponto ficava no fim de uma
+   linha e o ano sozinho na seguinte quando o olho quebrava no celular. */
+.eyebrow-selo { display: inline-flex; align-items: center; gap: var(--s-2xs); }
 
 .btn {
   display: inline-flex;
@@ -578,50 +581,23 @@ button {
      mesma propriedade transform e a bolha ficaria travando. */
 }
 
-/* ---------- disciplinas ---------- */
-.hero-disciplines {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-xs) var(--s-md);
-  margin-top: var(--s-2xl);
-  max-width: 34rem;
-}
-.hero-disciplines li {
-  position: relative;
-  font-size: var(--t-2xs);
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--text-dim);
-}
-.hero-disciplines li:not(:last-child)::after {
-  content: '';
-  position: absolute;
-  right: calc(var(--s-md) / -2 - 1px);
-  top: 50%;
-  width: 3px;
-  height: 3px;
-  border-radius: 50%;
-  background: var(--accent);
-  opacity: .6;
-}
-
-/* O contraste do título vem do peso, não de uma segunda fonte.
-   Inter é variável (300..800), então três pesos na mesma frase custam
-   zero em rede e dão a hierarquia que um peso só não dá: o verbo entra
-   em 400, o substantivo que carrega a proposta em 700, e a segunda
-   oração recua para 300. Sem isso o título lê como template.
-   Cada trecho é um elemento próprio porque o i18n troca textContent —
-   um <strong> aninhado dentro de um data-i18n seria apagado na troca
-   de idioma. */
 .hero-title {
-  font-size: var(--t-5xl);
+  /* Um degrau abaixo do topo da escala. Com a frase mais curta, o corpo
+     maior empurrava o título para quatro linhas e a dobra ficava pesada
+     — o oposto do que a frase curta procura. Em 72px ele fecha em duas
+     linhas em português e três em inglês.
+     A largura é em rem, não em ch: o `ch` depende da largura do
+     caractere, então cada idioma quebrava num ponto diferente e o
+     título avançava por baixo da bolha. */
+  font-size: var(--t-4xl);
   font-weight: 400;
   margin-bottom: var(--s-md);
-  /* O `ch` sozinho não bastava: em inglês a primeira linha ficava mais
-     curta que em português e o título avançava por baixo da bolha. O
-     teto em rem é o que garante que ele pare antes dela nos dois
-     idiomas, com três linhas em cada um. */
-  max-width: min(15ch, 46rem);
+  max-width: 44rem;
+  /* Em inglês a frase é um caractere mais longa que em português e
+     sobrava um "sense," sozinho na segunda linha. O balance reparte o
+     trecho em duas linhas parelhas e a viúva some, sem mexer no
+     português, que já fechava em duas linhas. */
+  text-wrap: balance;
   letter-spacing: -.045em;
   line-height: .96;
   font-optical-sizing: auto;
@@ -639,12 +615,16 @@ button {
   color: var(--text-soft);
 }
 
+/* Uma frase só. Sem a lista de disciplinas embaixo, ela virou a única
+   linha de apoio da dobra, então ganha um pouco de corpo e o espaço
+   abaixo dela encolhe: o vazio que sobrava empurrava os botões para
+   longe demais do texto. */
 .hero-lead {
   max-width: var(--measure-narrow);
-  font-size: var(--t-lg);
-  line-height: var(--lh-normal);
+  font-size: var(--t-xl);
+  line-height: var(--lh-snug);
   color: var(--text-soft);
-  margin-bottom: var(--s-xl);
+  margin-bottom: var(--s-lg);
 }
 
 .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-md); }
@@ -985,6 +965,12 @@ button {
    O objeto sai de trás do texto e vai para o topo, com opacidade menor:
    contraste de leitura vem antes do efeito. */
 @media (max-width: 900px) {
+  /* No celular o olho não cabe em uma linha. Sem o wrap, o texto quebra
+     sozinho e o carimbo do ano fica jogado à direita, centralizado na
+     altura das duas linhas. Com wrap, ele desce alinhado à esquerda com
+     o resto. */
+  .eyebrow { flex-wrap: wrap; row-gap: var(--s-3xs); }
+
   .hero-inner { max-width: none; }
   .hero-inner > * { max-width: none; }
   .hero-orb {
@@ -995,7 +981,6 @@ button {
     transform: none;
     animation: none;
   }
-  .hero-disciplines { margin-top: var(--s-xl); }
 }
 
 /* ---------- ALVOS DE TOQUE ----------
