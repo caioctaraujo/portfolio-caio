@@ -15,12 +15,12 @@ const PROJECTS = [
     pt: {
       title: 'Sports++',
       subtitle: 'Protótipo de app esportivo',
-      desc: 'Um app para acompanhar campeonatos sem o ruído dos portais tradicionais. O desafio foi hierarquizar muita informação — jogos, tabelas, estatísticas — numa tela pequena, sem que nada parecesse secundário. Protótipo navegável construído no Figma.'
+      desc: 'Um app para acompanhar campeonatos sem o ruído dos portais tradicionais. O desafio foi hierarquizar muita informação (jogos, tabelas, estatísticas) numa tela pequena, sem que nada parecesse secundário. Protótipo navegável construído no Figma.'
     },
     en: {
       title: 'Sports++',
       subtitle: 'Sports app prototype',
-      desc: 'An app for following championships without the noise of traditional sports portals. The challenge was ranking a lot of information — matches, standings, stats — on a small screen without anything feeling secondary. Interactive prototype built in Figma.'
+      desc: 'An app for following championships without the noise of traditional sports portals. The challenge was ranking a lot of information (matches, standings, stats) on a small screen without anything feeling secondary. Interactive prototype built in Figma.'
     }
   },
   {
@@ -32,13 +32,13 @@ const PROJECTS = [
     tags: ['Web Design', 'UI Design', 'B2B'],
     pt: {
       title: 'Arce Technology',
-      subtitle: 'Site institucional — broadcast e vídeo por IP',
-      desc: 'Site para uma empresa que opera transporte de vídeo ao vivo por IP no Brasil e na LatAm. O problema não era estética: era traduzir infraestrutura invisível — SD-WAN, agregação de links, contribuição e distribuição — para quem assina o contrato e não é engenheiro. Seis páginas, cinco marcas parceiras, um sistema só.'
+      subtitle: 'Site institucional de broadcast e vídeo por IP',
+      desc: 'Site para uma empresa que opera transporte de vídeo ao vivo por IP no Brasil e na LatAm. O problema não era estética: era traduzir infraestrutura invisível (SD-WAN, agregação de links, contribuição e distribuição) para quem assina o contrato e não é engenheiro. Seis páginas, cinco marcas parceiras, um sistema só.'
     },
     en: {
       title: 'Arce Technology',
-      subtitle: 'Company website — broadcast and IP video',
-      desc: 'A website for a company running live IP video transport across Brazil and LatAm. The problem was never aesthetics: it was translating invisible infrastructure — SD-WAN, link bonding, contribution and distribution — for the person who signs the contract and is not an engineer. Six pages, five partner brands, one system.'
+      subtitle: 'Company website for broadcast and IP video',
+      desc: 'A website for a company running live IP video transport across Brazil and LatAm. The problem was never aesthetics: it was translating invisible infrastructure (SD-WAN, link bonding, contribution and distribution) for the person who signs the contract and is not an engineer. Six pages, five partner brands, one system.'
     }
   },
   {
@@ -50,12 +50,12 @@ const PROJECTS = [
     tags: ['Landing Page', 'UI Design', 'Conversão'],
     pt: {
       title: 'Dinova',
-      subtitle: 'Landing page — marketing digital',
+      subtitle: 'Landing page de marketing digital',
       desc: 'Landing page para uma agência de marketing digital. Toda a página foi organizada em torno de uma única pergunta: em quanto tempo a pessoa entende o que a Dinova faz e por que deveria confiar nela? Prova social e CTA aparecem cedo, sem empurrar.'
     },
     en: {
       title: 'Dinova',
-      subtitle: 'Landing page — digital marketing',
+      subtitle: 'Landing page for digital marketing',
       desc: 'Landing page for a digital marketing agency. The whole page was organised around one question: how fast does a visitor understand what Dinova does and why they should trust it? Social proof and CTA show up early, without pushing.'
     }
   },
@@ -105,12 +105,12 @@ const PROJECTS = [
     pt: {
       title: 'Coleta Seletiva',
       subtitle: 'Infográfico educacional',
-      desc: 'Infográfico sobre coleta seletiva. O objetivo era que alguém entendesse o processo inteiro sem ler um parágrafo — cor, ícone e fluxo fazendo o trabalho que o texto normalmente faria.'
+      desc: 'Infográfico sobre coleta seletiva. O objetivo era que alguém entendesse o processo inteiro sem ler um parágrafo. Cor, ícone e fluxo fazem o trabalho que o texto normalmente faria.'
     },
     en: {
       title: 'Selective Waste Collection',
       subtitle: 'Educational infographic',
-      desc: 'An infographic about selective waste collection. The goal was for someone to understand the whole process without reading a paragraph — colour, icon and flow doing the work text usually does.'
+      desc: 'An infographic about selective waste collection. The goal was for someone to understand the whole process without reading a paragraph. Colour, icon and flow do the work text usually does.'
     }
   },
   {
@@ -141,12 +141,12 @@ const PROJECTS = [
     pt: {
       title: 'Decolar',
       subtitle: 'Peça publicitária conceitual',
-      desc: 'Conceito publicitário para a Decolar. Aqui o foco foi a promessa: vender o destino, não a passagem — imagem e copy trabalhando juntas para o mesmo clique.'
+      desc: 'Conceito publicitário para a Decolar. Aqui o foco foi a promessa: vender o destino, não a passagem, com imagem e copy trabalhando juntas para o mesmo clique.'
     },
     en: {
       title: 'Decolar',
       subtitle: 'Concept advertising',
-      desc: 'An advertising concept for Decolar. The focus here was the promise: sell the destination, not the ticket — image and copy working together toward the same click.'
+      desc: 'An advertising concept for Decolar. The focus here was the promise: sell the destination, not the ticket, with image and copy working together toward the same click.'
     }
   },
   {

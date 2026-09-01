@@ -28,14 +28,14 @@ const CASES = {
       { label: { pt: 'Ferramentas', en: 'Tools' },    value: { pt: 'Figma',                 en: 'Figma' } }
     ],
     pt: {
-      overview: 'Sports++ é uma plataforma de streaming de futebol centrada no usuário, que combina hiperpersonalização e interatividade em tempo real com uma interface intuitiva e fluida. O objetivo é transformar a forma como o torcedor consome conteúdo esportivo — sair do modelo de "canal ligado" e chegar em algo que responde ao que aquela pessoa específica quer ver.',
+      overview: 'Sports++ é uma plataforma de streaming de futebol centrada no usuário, que combina hiperpersonalização e interatividade em tempo real com uma interface intuitiva e fluida. O objetivo é transformar a forma como o torcedor consome conteúdo esportivo: sair do modelo de "canal ligado" e chegar em algo que responde ao que aquela pessoa específica quer ver.',
       challenge: {
         title: 'O desafio',
-        text: 'De que forma as deficiências atuais de usabilidade, hiperpersonalização e interatividade nas plataformas de streaming esportivo afetam o engajamento e a retenção dos usuários — e quais elementos de UI e UX podem fechar essas lacunas?'
+        text: 'De que forma as deficiências atuais de usabilidade, hiperpersonalização e interatividade nas plataformas de streaming esportivo afetam o engajamento e a retenção dos usuários, e quais elementos de UI e UX podem fechar essas lacunas?'
       },
       process: [
         { title: 'Research',   text: 'Levantamento das dores em plataformas existentes: o que o torcedor procura, onde ele desiste e o que ele não encontra.' },
-        { title: 'User Flow',  text: 'Mapeamento dos caminhos principais — assistir ao vivo, acompanhar estatísticas, rever lances — antes de desenhar qualquer tela.' },
+        { title: 'User Flow',  text: 'Mapeamento dos caminhos principais (assistir ao vivo, acompanhar estatísticas, rever lances) antes de desenhar qualquer tela.' },
         { title: 'Wireframes', text: 'Estrutura em baixa fidelidade para resolver hierarquia e densidade de informação sem a distração do visual.' },
         { title: 'UI Design',  text: 'Sistema visual em torno do laranja de destaque sobre base escura, com tipografia SF Pro e componentes reaproveitáveis.' },
         { title: 'Produto',    text: 'Protótipo navegável e testado, com o fluxo completo da plataforma.' }
@@ -53,14 +53,14 @@ const CASES = {
       ]
     },
     en: {
-      overview: 'Sports++ is a user-centered football streaming platform combining hyper-personalisation and real-time interactivity with an intuitive, fluid interface. The goal is to change how fans consume sports content — moving away from the "channel is on" model toward something that responds to what that specific person wants to watch.',
+      overview: 'Sports++ is a user-centered football streaming platform combining hyper-personalisation and real-time interactivity with an intuitive, fluid interface. The goal is to change how fans consume sports content: moving away from the "channel is on" model toward something that responds to what that specific person wants to watch.',
       challenge: {
         title: 'The challenge',
-        text: 'How do current shortcomings in usability, hyper-personalisation and interactivity across sports streaming platforms affect user engagement and retention — and which UI and UX elements can close those gaps?'
+        text: 'How do current shortcomings in usability, hyper-personalisation and interactivity across sports streaming platforms affect user engagement and retention, and which UI and UX elements can close those gaps?'
       },
       process: [
         { title: 'Research',   text: 'Mapping pain points in existing platforms: what fans look for, where they drop off, and what they never find.' },
-        { title: 'User flow',  text: 'Charting the main paths — watching live, following stats, rewatching plays — before drawing a single screen.' },
+        { title: 'User flow',  text: 'Charting the main paths (watching live, following stats, rewatching plays) before drawing a single screen.' },
         { title: 'Wireframes', text: 'Low-fidelity structure to solve hierarchy and information density without the distraction of visual design.' },
         { title: 'UI design',  text: 'A visual system built on accent orange over a dark base, SF Pro typography and reusable components.' },
         { title: 'Product',    text: 'A navigable, tested prototype covering the full platform flow.' }
@@ -86,7 +86,7 @@ const CASES = {
     }),
     facts: [
       { label: { pt: 'Papel',       en: 'Role' },   value: { pt: 'UI Design, Landing Page', en: 'UI Design, Landing Page' } },
-      { label: { pt: 'Cliente',     en: 'Client' }, value: { pt: 'Dinova — marketing digital', en: 'Dinova — digital marketing' } },
+      { label: { pt: 'Cliente',     en: 'Client' }, value: { pt: 'Dinova, marketing digital', en: 'Dinova, digital marketing' } },
       { label: { pt: 'Ano',         en: 'Year' },   value: { pt: '2024', en: '2024' } },
       { label: { pt: 'Ferramentas', en: 'Tools' },  value: { pt: 'Figma', en: 'Figma' } }
     ],
@@ -94,16 +94,16 @@ const CASES = {
       overview: 'Landing page para a Dinova, agência de marketing digital focada em resultado. A página inteira foi organizada em torno de uma única pergunta: em quanto tempo a pessoa entende o que a Dinova faz e por que deveria confiar nela?',
       challenge: {
         title: 'O desafio',
-        text: 'Agência de marketing é um mercado onde todo mundo promete a mesma coisa. A página precisava responder rápido a três dúvidas — o que vocês fazem, para quem, e que resultado já entregaram — antes de pedir qualquer coisa do visitante.'
+        text: 'Agência de marketing é um mercado onde todo mundo promete a mesma coisa. A página precisava responder rápido a três dúvidas (o que vocês fazem, para quem, e que resultado já entregaram) antes de pedir qualquer coisa do visitante.'
       },
       process: [
         { title: 'Estrutura', text: 'Sequência das seções definida pela ordem em que as dúvidas aparecem na cabeça do visitante, não pela ordem em que a agência gosta de se apresentar.' },
-        { title: 'Hierarquia', text: 'Um destaque por seção. O laranja da marca só aparece onde existe uma decisão a tomar — botão, número, palavra-chave.' },
+        { title: 'Hierarquia', text: 'Um destaque por seção. O laranja da marca só aparece onde existe uma decisão a tomar: botão, número, palavra-chave.' },
         { title: 'Interface',  text: 'Base escura para os blocos de argumentação, blocos claros para respiro, e um único formulário no fim do percurso.' }
       ],
       highlights: [
         { title: 'Quem somos',        text: 'Posicionamento em dois parágrafos curtos, logo depois da promessa do topo.' },
-        { title: 'Seis serviços',     text: 'Criação de sites, social media, tráfego pago, identidade visual, captação audiovisual e Google Meu Negócio — em grade escaneável.' },
+        { title: 'Seis serviços',     text: 'Criação de sites, social media, tráfego pago, identidade visual, captação audiovisual e Google Meu Negócio, em grade escaneável.' },
         { title: 'Prova em números',  text: 'Bloco de resultados em destaque, com os números que a agência usa como argumento comercial.' },
         { title: 'Um CTA por vez',    text: 'Cada seção termina em uma única ação, sempre a mesma: solicitar a análise gratuita.' }
       ],
@@ -116,16 +116,16 @@ const CASES = {
       overview: 'A landing page for Dinova, a results-focused digital marketing agency. The whole page was organised around a single question: how fast does a visitor understand what Dinova does and why they should trust it?',
       challenge: {
         title: 'The challenge',
-        text: 'Marketing agencies are a market where everyone promises the same thing. The page had to answer three doubts quickly — what you do, who for, and what results you have delivered — before asking anything of the visitor.'
+        text: 'Marketing agencies are a market where everyone promises the same thing. The page had to answer three doubts quickly (what you do, who for, and what results you have delivered) before asking anything of the visitor.'
       },
       process: [
         { title: 'Structure', text: 'Section order driven by the order doubts appear in the visitor’s head, not by the order the agency likes to present itself.' },
-        { title: 'Hierarchy', text: 'One highlight per section. The brand orange appears only where there is a decision to make — button, number, keyword.' },
+        { title: 'Hierarchy', text: 'One highlight per section. The brand orange appears only where there is a decision to make: button, number, keyword.' },
         { title: 'Interface', text: 'Dark base for the argument blocks, light blocks for breathing room, and a single form at the end of the path.' }
       ],
       highlights: [
         { title: 'Who we are',      text: 'Positioning in two short paragraphs, right after the promise at the top.' },
-        { title: 'Six services',    text: 'Websites, social media, paid traffic, visual identity, video production and Google Business Profile — in a scannable grid.' },
+        { title: 'Six services',    text: 'Websites, social media, paid traffic, visual identity, video production and Google Business Profile, in a scannable grid.' },
         { title: 'Proof in numbers',text: 'A highlighted results block carrying the numbers the agency uses commercially.' },
         { title: 'One CTA at a time', text: 'Every section ends in a single action, always the same one: request the free analysis.' }
       ],
@@ -147,7 +147,7 @@ Object.assign(CASES, {
     }),
     facts: [
       { label: { pt: 'Papel',       en: 'Role' },  value: { pt: 'UX Research, UI Design', en: 'UX Research, UI Design' } },
-      { label: { pt: 'Tipo',        en: 'Type' },  value: { pt: 'App mobile — conceito',  en: 'Mobile app — concept' } },
+      { label: { pt: 'Tipo',        en: 'Type' },  value: { pt: 'App mobile, conceito',  en: 'Mobile app, concept' } },
       { label: { pt: 'Ano',         en: 'Year' },  value: { pt: '2022', en: '2022' } },
       { label: { pt: 'Ferramentas', en: 'Tools' }, value: { pt: 'Figma', en: 'Figma' } }
     ],
@@ -158,10 +158,10 @@ Object.assign(CASES, {
         text: 'A conta de luz subindo e o morador sem nenhuma visibilidade sobre onde o consumo acontece. A pergunta que guiou o projeto: de que forma podemos contribuir com a otimização de gastos e o controle de energia dentro do ambiente doméstico?'
       },
       process: [
-        { title: 'Hipóteses',    text: 'Três recortes da mesma questão — uma pergunta relacional (consumo x conhecimento do morador), uma descritiva (que métodos e ferramentas já são usados) e uma causal (efeitos do gasto excessivo a longo prazo).' },
+        { title: 'Hipóteses',    text: 'Três recortes da mesma questão: uma pergunta relacional (consumo x conhecimento do morador), uma descritiva (que métodos e ferramentas já são usados) e uma causal (efeitos do gasto excessivo a longo prazo).' },
         { title: 'Stakeholders', text: 'Mapa de quem é afetado: moradores e pagadores da conta no centro, e ao redor produtoras de energia, bancos, governo, ambientalistas, pequenos negócios e investidores do setor.' },
         { title: 'Protótipo',    text: 'Fluxo completo em alta fidelidade, do onboarding ao acompanhamento por aparelho.' },
-        { title: 'Interface',    text: 'Direção minimalista com consistência e padronização como regra — mesma estrutura de card, mesmo espaçamento, mesmo padrão de botão em todo o app.' }
+        { title: 'Interface',    text: 'Direção minimalista com consistência e padronização como regra: mesma estrutura de card, mesmo espaçamento, mesmo padrão de botão em todo o app.' }
       ],
       highlights: [
         { title: 'Consumo por aparelho', text: 'O morador vê onde a energia está indo, não só quanto custou no fim do mês.' },
@@ -170,7 +170,7 @@ Object.assign(CASES, {
       ],
       learnings: [
         'Começar pelas hipóteses muda o projeto inteiro: sem elas, eu teria desenhado um dashboard bonito respondendo à pergunta errada.',
-        'O mapa de stakeholders mostrou que o problema tem mais lados do que o usuário final — e isso apareceu no produto.'
+        'O mapa de stakeholders mostrou que o problema tem mais lados do que o usuário final, e isso apareceu no produto.'
       ]
     },
     en: {
@@ -180,10 +180,10 @@ Object.assign(CASES, {
         text: 'Electricity bills rising while residents have no visibility into where the consumption actually happens. The guiding question: how can we contribute to optimising spend and controlling energy inside the home?'
       },
       process: [
-        { title: 'Hypotheses',   text: 'Three cuts of the same question — a relational one (consumption vs. resident awareness), a descriptive one (what methods and tools are already used) and a causal one (long-term effects of excessive use).' },
+        { title: 'Hypotheses',   text: 'Three cuts of the same question: a relational one (consumption vs. resident awareness), a descriptive one (what methods and tools are already used) and a causal one (long-term effects of excessive use).' },
         { title: 'Stakeholders', text: 'A map of who is affected: residents and bill payers at the centre, surrounded by energy producers, banks, government, environmentalists, small businesses and sector investors.' },
         { title: 'Prototype',    text: 'A full high-fidelity flow, from onboarding to per-appliance tracking.' },
-        { title: 'Interface',    text: 'A minimalist direction with consistency and standardisation as the rule — same card structure, same spacing, same button pattern throughout.' }
+        { title: 'Interface',    text: 'A minimalist direction with consistency and standardisation as the rule: same card structure, same spacing, same button pattern throughout.' }
       ],
       highlights: [
         { title: 'Per-appliance usage', text: 'Residents see where the energy is going, not just what it cost at month end.' },
@@ -192,7 +192,7 @@ Object.assign(CASES, {
       ],
       learnings: [
         'Starting from hypotheses changes the whole project: without them I would have designed a pretty dashboard answering the wrong question.',
-        'The stakeholder map showed the problem has more sides than the end user — and that showed up in the product.'
+        'The stakeholder map showed the problem has more sides than the end user, and that showed up in the product.'
       ]
     }
   },
@@ -243,7 +243,7 @@ Object.assign(CASES, {
       { label: { pt: 'Ferramentas', en: 'Tools' }, value: { pt: 'Illustrator', en: 'Illustrator' } }
     ],
     pt: {
-      overview: 'Infográfico sobre coleta seletiva. O objetivo era que alguém entendesse o processo inteiro sem ler um parágrafo — cor, ícone e fluxo fazendo o trabalho que o texto normalmente faria.',
+      overview: 'Infográfico sobre coleta seletiva. O objetivo era que alguém entendesse o processo inteiro sem ler um parágrafo. Cor, ícone e fluxo fazem o trabalho que o texto normalmente faria.',
       challenge: {
         title: 'O desafio',
         text: 'Conteúdo educativo compete com a atenção de quem não pediu para ser educado. A peça precisava entregar o essencial numa passada de olho e o detalhe só para quem parasse.'
@@ -253,7 +253,7 @@ Object.assign(CASES, {
       ]
     },
     en: {
-      overview: 'An infographic about selective waste collection. The goal was for someone to understand the whole process without reading a paragraph — colour, icon and flow doing the work text usually does.',
+      overview: 'An infographic about selective waste collection. The goal was for someone to understand the whole process without reading a paragraph. Colour, icon and flow do the work text usually does.',
       challenge: {
         title: 'The challenge',
         text: 'Educational content competes for the attention of people who did not ask to be educated. The piece had to deliver the essentials at a glance and the detail only to whoever stopped.'
@@ -309,23 +309,23 @@ Object.assign(CASES, {
       { label: { pt: 'Ferramentas', en: 'Tools' }, value: { pt: 'Photoshop', en: 'Photoshop' } }
     ],
     pt: {
-      overview: 'Conceito publicitário para a Decolar. O foco foi a promessa: vender o destino, não a passagem — imagem e copy trabalhando juntas para o mesmo clique.',
+      overview: 'Conceito publicitário para a Decolar. O foco foi a promessa: vender o destino, não a passagem, com imagem e copy trabalhando juntas para o mesmo clique.',
       challenge: {
         title: 'O desafio',
         text: 'Anúncio de passagem aérea costuma competir por preço. A proposta era competir por desejo e deixar o preço como consequência.'
       },
       learnings: [
-        'Quando a imagem já diz o destino, a copy pode ser curta — e fica melhor.'
+        'Quando a imagem já diz o destino, a copy pode ser curta, e fica melhor assim.'
       ]
     },
     en: {
-      overview: 'An advertising concept for Decolar. The focus was the promise: sell the destination, not the ticket — image and copy working together toward the same click.',
+      overview: 'An advertising concept for Decolar. The focus was the promise: sell the destination, not the ticket, with image and copy working together toward the same click.',
       challenge: {
         title: 'The challenge',
         text: 'Airfare ads usually compete on price. The proposal was to compete on desire and let price be a consequence.'
       },
       learnings: [
-        'When the image already says the destination, the copy can be short — and it is better for it.'
+        'When the image already says the destination, the copy can be short, and it is better for it.'
       ]
     }
   },
@@ -348,7 +348,7 @@ Object.assign(CASES, {
         text: 'Carreira longa gera dado demais. O risco era montar uma tabela bonita em vez de uma narrativa.'
       },
       learnings: [
-        'Em data viz, cortar dado é decisão de design — e normalmente a mais importante.'
+        'Em data viz, cortar dado é decisão de design, e normalmente a mais importante.'
       ]
     },
     en: {
@@ -358,7 +358,7 @@ Object.assign(CASES, {
         text: 'A long career produces too much data. The risk was building a pretty table instead of a narrative.'
       },
       learnings: [
-        'In data viz, cutting data is a design decision — usually the most important one.'
+        'In data viz, cutting data is a design decision, usually the most important one.'
       ]
     }
   }
@@ -397,7 +397,7 @@ CASES['sports-plus'].blocks = {
         { title: 'Análise comparativa', text: 'Benchmarking de YouTube, Twitch, DAZN e Prime Video em três frentes: usabilidade, personalização e interatividade. O objetivo era achar onde todas falham ao mesmo tempo.' },
         { title: 'Revisão de literatura', text: 'Nielsen, Norman e Krug para princípios de usabilidade; Accenture e Forrester para a expectativa de fluidez e controle; Böcker e Wenz para interação contextual em tempo real.' },
         { title: 'Mapeamento da jornada', text: 'Entender na prática como o torcedor usa as plataformas hoje e onde ele trava. O mapeamento revelou pontos de frustração recorrentes e as oportunidades mais diretas.' },
-        { title: 'Desenvolvimento do protótipo', text: 'Média fidelidade por escolha, não por limitação: dá para validar fluxo, lógica de navegação e estrutura sem o peso do acabamento visual — e ajustar rápido.' },
+        { title: 'Desenvolvimento do protótipo', text: 'Média fidelidade por escolha, não por limitação: dá para validar fluxo, lógica de navegação e estrutura sem o peso do acabamento visual, e ajustar rápido.' },
         { title: 'Testes de usabilidade', text: 'Tarefas reais alinhadas à jornada ideal: favoritar um jogo, conferir estatísticas ao vivo, votar em uma enquete, salvar um lance e voltar nele depois.' }
       ]
     },
@@ -405,7 +405,7 @@ CASES['sports-plus'].blocks = {
     {
       type: 'figure',
       title: 'Onde as plataformas atuais falham',
-      text: 'Quatro plataformas avaliadas nas três frentes. Nenhuma resolve as três ao mesmo tempo — e a interatividade é a lacuna mais aberta do mercado.',
+      text: 'Quatro plataformas avaliadas nas três frentes. Nenhuma resolve as três ao mesmo tempo, e a interatividade é a lacuna mais aberta do mercado.',
       src: SP + 'f-benchmark.jpg',
       caption: 'Análise comparativa: YouTube, Twitch, DAZN e Prime Video.'
     },
@@ -413,7 +413,7 @@ CASES['sports-plus'].blocks = {
     {
       type: 'figure',
       title: 'Jornada e fluxo do usuário',
-      text: 'O mapeamento saiu do "o que a plataforma oferece" para "o que a pessoa está tentando fazer" — e virou fluxo antes de virar tela. Quais caminhos existem, onde eles se cruzam e onde o usuário pode se perder. É daí que vieram as decisões de hierarquia do produto.',
+      text: 'O mapeamento saiu do "o que a plataforma oferece" para "o que a pessoa está tentando fazer", e virou fluxo antes de virar tela. Quais caminhos existem, onde eles se cruzam e onde o usuário pode se perder. É daí que vieram as decisões de hierarquia do produto.',
       src: SP + 'f-userflow.jpg',
       caption: 'User flow completo da plataforma.'
     },
@@ -494,7 +494,7 @@ CASES['sports-plus'].blocks = {
       type: 'cards',
       title: 'O que a solução entrega',
       items: [
-        { title: 'Experiência hiperpersonalizada', text: 'Conteúdo montado a partir do comportamento, dos times e das ligas de preferência — com o usuário no controle do que aparece.' },
+        { title: 'Experiência hiperpersonalizada', text: 'Conteúdo montado a partir do comportamento, dos times e das ligas de preferência, com o usuário no controle do que aparece.' },
         { title: 'Estatísticas ao vivo',           text: 'Posse, finalizações, cartões e mais em tempo real, sem sair da transmissão.' },
         { title: 'Melhores momentos e replay',     text: 'Salvar, rever e compartilhar lances no instante em que acontecem.' },
         { title: 'Protótipo testado',              text: 'Clareza, acessibilidade e desempenho interativo validados com usuários antes de fechar o design.' }
@@ -516,7 +516,7 @@ CASES['sports-plus'].blocks = {
       type: 'text',
       title: 'Conclusão',
       body: [
-        'O projeto apresentou uma solução para os principais desafios enfrentados por usuários em plataformas de streaming de futebol: usabilidade, personalização e interatividade. A partir de uma metodologia centrada no usuário — análise de mercado, mapeamento da jornada, protótipo de média fidelidade e testes de usabilidade — foi possível validar uma experiência mais fluida, envolvente e personalizada.',
+        'O projeto apresentou uma solução para os principais desafios enfrentados por usuários em plataformas de streaming de futebol: usabilidade, personalização e interatividade. A partir de uma metodologia centrada no usuário (análise de mercado, mapeamento da jornada, protótipo de média fidelidade e testes de usabilidade), foi possível validar uma experiência mais fluida, envolvente e personalizada.',
         'A proposta reforça uma ideia simples: em um mercado altamente competitivo, autonomia e engajamento não são enfeite de interface. São estratégia de retenção.'
       ]
     }
@@ -530,7 +530,7 @@ CASES['sports-plus'].blocks = {
         { title: 'Competitive analysis', text: 'Benchmarking YouTube, Twitch, DAZN and Prime Video across three fronts: usability, personalization and interactivity. The goal was finding where all of them fall short at once.' },
         { title: 'Literature review', text: 'Nielsen, Norman and Krug on usability principles; Accenture and Forrester on the expectation of fluidity and control; Böcker and Wenz on real-time contextual interaction.' },
         { title: 'Journey mapping', text: 'Understanding how fans actually use these platforms today and where they get stuck. The map surfaced recurring friction points and the most direct opportunities.' },
-        { title: 'Prototype development', text: 'Medium fidelity by choice, not by limitation: it validates flow, navigation logic and structure without the weight of visual polish — and it adjusts fast.' },
+        { title: 'Prototype development', text: 'Medium fidelity by choice, not by limitation: it validates flow, navigation logic and structure without the weight of visual polish, and it adjusts fast.' },
         { title: 'Usability testing', text: 'Real tasks drawn from the ideal journey: favorite a match, check live stats, vote in a poll, save a highlight and come back to it later.' }
       ]
     },
@@ -538,7 +538,7 @@ CASES['sports-plus'].blocks = {
     {
       type: 'figure',
       title: 'Where current platforms fall short',
-      text: 'Four platforms assessed across three fronts. None solves all three at once — and interactivity is the widest gap in the market.',
+      text: 'Four platforms assessed across three fronts. None solves all three at once, and interactivity is the widest gap in the market.',
       src: SP + 'f-benchmark.jpg',
       caption: 'Competitive analysis: YouTube, Twitch, DAZN and Prime Video.'
     },
@@ -546,7 +546,7 @@ CASES['sports-plus'].blocks = {
     {
       type: 'figure',
       title: 'Journey and user flow',
-      text: 'Mapping moved the question from "what does the platform offer" to "what is this person trying to do" — and became a flow before it became screens. Which paths exist, where they cross, and where a user could get lost. Every hierarchy decision in the product came from there.',
+      text: 'Mapping moved the question from "what does the platform offer" to "what is this person trying to do", and became a flow before it became screens. Which paths exist, where they cross, and where a user could get lost. Every hierarchy decision in the product came from there.',
       src: SP + 'f-userflow.jpg',
       caption: 'Complete user flow.'
     },
@@ -627,7 +627,7 @@ CASES['sports-plus'].blocks = {
       type: 'cards',
       title: 'What the solution delivers',
       items: [
-        { title: 'Hyperpersonalized experience', text: 'Content assembled from behavior, teams and preferred leagues — with the user in control of what shows up.' },
+        { title: 'Hyperpersonalized experience', text: 'Content assembled from behavior, teams and preferred leagues, with the user in control of what shows up.' },
         { title: 'Live match stats',             text: 'Possession, shots, cards and more in real time, without leaving the stream.' },
         { title: 'Highlights and instant replay', text: 'Save, replay and share key moments the instant they happen.' },
         { title: 'User-tested prototype',        text: 'Clarity, accessibility and interactive performance validated with users before locking the design.' }
@@ -649,7 +649,7 @@ CASES['sports-plus'].blocks = {
       type: 'text',
       title: 'Conclusion',
       body: [
-        'The project proposed a solution to the core challenges users face on football streaming platforms: usability, personalization and interactivity. Through a user-centered methodology — market analysis, journey mapping, a medium-fidelity prototype and usability testing — it validated a more fluid, engaging and personalized experience.',
+        'The project proposed a solution to the core challenges users face on football streaming platforms: usability, personalization and interactivity. Through a user-centered methodology (market analysis, journey mapping, a medium-fidelity prototype and usability testing), it validated a more fluid, engaging and personalized experience.',
         'The takeaway is simple: in a highly competitive market, autonomy and engagement are not interface decoration. They are a retention strategy.'
       ]
     }
@@ -696,7 +696,7 @@ CASES['sports-plus'].blocks.en.splice(7, 0, {
 CASES['sports-plus'].blocks.pt.splice(4, 0, {
   type: 'gallery',
   title: 'Entrada e conta',
-  text: 'Antes da primeira partida existe todo um caminho de entrada. Landing, login, cadastro, seleção de perfil e ajustes seguem o mesmo sistema visual do resto da plataforma — a personalização começa aqui, não depois.',
+  text: 'Antes da primeira partida existe todo um caminho de entrada. Landing, login, cadastro, seleção de perfil e ajustes seguem o mesmo sistema visual do resto da plataforma: a personalização começa aqui, não depois.',
   items: [
     { src: SP + 's-landing.jpg',  label: 'Landing page' },
     { src: SP + 's-login.jpg',    label: 'Login' },
@@ -709,7 +709,7 @@ CASES['sports-plus'].blocks.pt.splice(4, 0, {
 CASES['sports-plus'].blocks.en.splice(4, 0, {
   type: 'gallery',
   title: 'Entry and account',
-  text: 'There is a whole path before the first match. Landing, login, sign-up, profile selection and settings all follow the same visual system as the rest of the platform — personalization starts here, not later.',
+  text: 'There is a whole path before the first match. Landing, login, sign-up, profile selection and settings all follow the same visual system as the rest of the platform: personalization starts here, not later.',
   items: [
     { src: SP + 's-landing.jpg',  label: 'Landing page' },
     { src: SP + 's-login.jpg',    label: 'Login' },
@@ -745,26 +745,26 @@ CASES['arce'] = {
   ],
 
   pt: {
-    overview: 'A Arce Technology leva tecnologia de broadcast e transporte de vídeo ao vivo por IP para emissoras, produtoras e operações de mídia no Brasil e na América Latina. O trabalho foi desenhar o site: uma home que explica a operação e cinco páginas de parceiros globais — Peplink, Small Pixels, System73, Caton e Sencore — cada uma com marca própria, todas dentro do mesmo sistema.',
+    overview: 'A Arce Technology leva tecnologia de broadcast e transporte de vídeo ao vivo por IP para emissoras, produtoras e operações de mídia no Brasil e na América Latina. O trabalho foi desenhar o site: uma home que explica a operação e cinco páginas de parceiros globais (Peplink, Small Pixels, System73, Caton e Sencore), cada uma com marca própria, todas dentro do mesmo sistema.',
     challenge: {
       title: 'O desafio',
       text: 'Como vender uma infraestrutura que ninguém vê? Quem compra broadcast não decide por tela bonita: decide por confiabilidade, prova e proximidade. A página precisava carregar densidade técnica sem virar datasheet, e sustentar cinco identidades de parceiros sem virar catálogo.'
     },
     learnings: [
-      'Em B2B técnico, clareza vale mais que sofisticação. O comprador quer entender rápido o que aquilo resolve e por que confiar — o resto é decoração.',
+      'Em B2B técnico, clareza vale mais que sofisticação. O comprador quer entender rápido o que aquilo resolve e por que confiar. O resto é decoração.',
       'Um template bem pensado economiza mais tempo que qualquer biblioteca de componentes improvisada: cinco páginas saíram do mesmo molde sem parecerem iguais.',
       'Usar a marca de terceiros dentro da sua exige regra. Definir onde o parceiro manda e onde a Arce manda foi o que impediu a página de virar colcha de retalhos.'
     ]
   },
 
   en: {
-    overview: 'Arce Technology brings broadcast and live IP video transport to networks, production companies and media operations across Brazil and Latin America. The work was designing the website: a home page explaining the operation, plus five global partner pages — Peplink, Small Pixels, System73, Caton and Sencore — each with its own brand, all inside the same system.',
+    overview: 'Arce Technology brings broadcast and live IP video transport to networks, production companies and media operations across Brazil and Latin America. The work was designing the website: a home page explaining the operation, plus five global partner pages (Peplink, Small Pixels, System73, Caton and Sencore), each with its own brand, all inside the same system.',
     challenge: {
       title: 'The challenge',
       text: 'How do you sell infrastructure nobody sees? Broadcast buyers do not decide on a pretty screen: they decide on reliability, proof and proximity. The page had to carry technical density without becoming a datasheet, and hold five partner identities without becoming a catalog.'
     },
     learnings: [
-      'In technical B2B, clarity beats sophistication. The buyer wants to understand fast what it solves and why to trust it — the rest is decoration.',
+      'In technical B2B, clarity beats sophistication. The buyer wants to understand fast what it solves and why to trust it. The rest is decoration.',
       'A well-considered template saves more time than any improvised component library: five pages came out of the same mold without looking identical.',
       'Using someone else’s brand inside your own needs a rule. Defining where the partner leads and where Arce leads is what kept the page from becoming a patchwork.'
     ]
@@ -778,7 +778,7 @@ CASES['arce'] = {
         title: 'Três decisões que sustentam a página',
         items: [
           { title: 'Número antes de adjetivo', text: 'POC em 2 a 4 semanas. Mais de 70 patentes. Até 80% menos carga de CDN. Cada bloco de texto ancora numa medida, porque é assim que esse comprador compara fornecedor.' },
-          { title: 'Ilustração no lugar de foto', text: 'Foto de equipamento de broadcast envelhece rápido e todo fabricante usa a mesma imagem de banco. A ilustração vetorial em laranja e branco manteve a página autoral — e barata de manter.' },
+          { title: 'Ilustração no lugar de foto', text: 'Foto de equipamento de broadcast envelhece rápido e todo fabricante usa a mesma imagem de banco. A ilustração vetorial em laranja e branco manteve a página autoral, e barata de manter.' },
           { title: 'Um template, cinco marcas', text: 'As páginas de parceiro seguem sempre a mesma estrutura: logo, promessa em uma frase, razões numeradas, prova e CTA. A marca do parceiro entra só no topo; o resto do território é da Arce.' }
         ]
       },
@@ -786,10 +786,10 @@ CASES['arce'] = {
       {
         type: 'figure',
         title: 'A home',
-        text: 'A página segue uma sequência de perguntas, não de seções: o que a Arce transporta, por que ela é diferente, como ela trabalha, com quem ela trabalha, o que ela oferece e para onde ela está indo com IA. O formulário só aparece no fim — depois de a página ter dado motivo.',
+        text: 'A página segue uma sequência de perguntas, não de seções: o que a Arce transporta, por que ela é diferente, como ela trabalha, com quem ela trabalha, o que ela oferece e para onde ela está indo com IA. O formulário só aparece no fim, depois de a página ter dado motivo.',
         src: AR + 'a-landing.jpg',
         frame: true,
-        caption: 'Home — Arce Technology'
+        caption: 'Home da Arce Technology'
       },
 
       {
@@ -800,7 +800,7 @@ CASES['arce'] = {
             title: 'Peplink',
             src: AR + 'a-peplink.jpg',
             frame: true,
-            bullets: ['Transporte IP seguro para sinais broadcast, com SD-WAN e agregação de múltiplas conexões WAN', 'Mais de 70 patentes na tecnologia SpeedFusion — o número abre a lista de razões', 'Acordo com a Starlink como Authorized Technology Provider, em bloco próprio', 'Fecha com o certificado de engenharia Peplink × Arce: prova de capacidade local, não promessa']
+            bullets: ['Transporte IP seguro para sinais broadcast, com SD-WAN e agregação de múltiplas conexões WAN', 'Mais de 70 patentes na tecnologia SpeedFusion: o número abre a lista de razões', 'Acordo com a Starlink como Authorized Technology Provider, em bloco próprio', 'Fecha com o certificado de engenharia Peplink × Arce: prova de capacidade local, não promessa']
           },
           {
             title: 'Caton Technology',
@@ -818,7 +818,7 @@ CASES['arce'] = {
             title: 'Small Pixels',
             src: AR + 'a-smallpixels.jpg',
             frame: true,
-            bullets: ['IA aplicada a vídeo e imagem: mais resolução com menos banda', 'Benefícios traduzidos em situação de uso — VOD, escalonamento para 4K, restauro de arquivo', 'Fecha ligando a tecnologia ao custo operacional de quem contrata']
+            bullets: ['IA aplicada a vídeo e imagem: mais resolução com menos banda', 'Benefícios traduzidos em situação de uso: VOD, escalonamento para 4K, restauro de arquivo', 'Fecha ligando a tecnologia ao custo operacional de quem contrata']
           },
           {
             title: 'System73',
@@ -836,7 +836,7 @@ CASES['arce'] = {
         title: 'Three decisions holding the page together',
         items: [
           { title: 'Numbers before adjectives', text: 'A PoC in 2 to 4 weeks. Over 70 patents. Up to 80% less CDN load. Every block of copy anchors on a measurement, because that is how this buyer compares vendors.' },
-          { title: 'Illustration instead of photography', text: 'Photos of broadcast gear age fast and every manufacturer uses the same stock shot. Vector illustration in orange and white kept the page original — and cheap to maintain.' },
+          { title: 'Illustration instead of photography', text: 'Photos of broadcast gear age fast and every manufacturer uses the same stock shot. Vector illustration in orange and white kept the page original, and cheap to maintain.' },
           { title: 'One template, five brands', text: 'Partner pages always follow the same structure: logo, one-sentence promise, numbered reasons, proof and CTA. The partner brand appears only at the top; the rest of the territory is Arce.' }
         ]
       },
@@ -844,10 +844,10 @@ CASES['arce'] = {
       {
         type: 'figure',
         title: 'The home page',
-        text: 'The page follows a sequence of questions, not of sections: what Arce transports, why it is different, how it works, who it works with, what it offers and where it is heading with AI. The form only shows up at the end — after the page has given a reason.',
+        text: 'The page follows a sequence of questions, not of sections: what Arce transports, why it is different, how it works, who it works with, what it offers and where it is heading with AI. The form only shows up at the end, after the page has given a reason.',
         src: AR + 'a-landing.jpg',
         frame: true,
-        caption: 'Home — Arce Technology'
+        caption: 'Arce Technology home'
       },
 
       {
@@ -858,7 +858,7 @@ CASES['arce'] = {
             title: 'Peplink',
             src: AR + 'a-peplink.jpg',
             frame: true,
-            bullets: ['Secure IP transport for broadcast signals, with SD-WAN and multi-WAN bonding', 'Over 70 patents in SpeedFusion technology — the number opens the list of reasons', 'The Starlink agreement as Authorized Technology Provider, in its own block', 'Closes with the Peplink × Arce engineering certificate: proof of local capability, not a promise']
+            bullets: ['Secure IP transport for broadcast signals, with SD-WAN and multi-WAN bonding', 'Over 70 patents in SpeedFusion technology: the number opens the list of reasons', 'The Starlink agreement as Authorized Technology Provider, in its own block', 'Closes with the Peplink × Arce engineering certificate: proof of local capability, not a promise']
           },
           {
             title: 'Caton Technology',
@@ -876,7 +876,7 @@ CASES['arce'] = {
             title: 'Small Pixels',
             src: AR + 'a-smallpixels.jpg',
             frame: true,
-            bullets: ['AI applied to video and image: more resolution on less bandwidth', 'Benefits translated into use cases — VOD, upscaling to 4K, archive restoration', 'Closes by tying the technology back to the client operational cost']
+            bullets: ['AI applied to video and image: more resolution on less bandwidth', 'Benefits translated into use cases: VOD, upscaling to 4K, archive restoration', 'Closes by tying the technology back to the client operational cost']
           },
           {
             title: 'System73',

@@ -66,7 +66,7 @@
       '<h2 class="case-h2">' + esc(title) + '</h2>' +
       '<div class="case-gallery">' + images.map(function (src, i) {
         return '<figure class="shot" data-index="' + i + '">' +
-          '<img src="' + src + '" alt="' + esc(project[lang].title) + ' — ' + (i + 1) + '" loading="lazy" />' +
+          '<img src="' + src + '" alt="' + esc(project[lang].title) + ', imagem ' + (i + 1) + '" loading="lazy" />' +
         '</figure>';
       }).join('') + '</div></section>';
   }
@@ -237,7 +237,7 @@
     if (data.accent) root.style.setProperty('--accent', data.accent);
     else root.style.removeProperty('--accent');
     var p = project[lang];
-    document.title = p.title + ' — Caio Torres';
+    document.title = p.title + ' · Caio Torres';
 
     root.innerHTML =
       /* capa */

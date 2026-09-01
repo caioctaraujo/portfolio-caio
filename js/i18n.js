@@ -14,7 +14,7 @@ const I18N = {
     'hero.t1': 'Interfaces que',
     'hero.t2': 'resolvem',
     'hero.t3': 'o problema certo.',
-    'hero.lead': 'Desenho produtos digitais e implemento a interface deles. Pesquisa, fluxo, sistema de componentes e código — o caminho inteiro.',
+    'hero.lead': 'Desenho produtos digitais e implemento a interface deles. Pesquisa, fluxo, sistema de componentes e código: o caminho inteiro.',
     'hero.ctaWork': 'Ver o trabalho',
     'hero.ctaTalk': 'Falar comigo',
     'hero.d1': 'Product Design',
@@ -41,7 +41,7 @@ const I18N = {
 
     'about.title': 'Sobre mim',
     'about.p1': 'A maior parte das decisões boas acontece antes da primeira tela. Por isso eu começo pelo problema, não pelo layout.',
-    'about.p2': 'Atuo na fronteira entre produto e engenharia: pesquisa e fluxo de um lado, sistema de componentes e implementação do outro. Desenhar e construir a mesma coisa encurta a distância entre a decisão e o que chega na tela. Este site é um exemplo — o design e o código são meus.',
+    'about.p2': 'Atuo na fronteira entre produto e engenharia: pesquisa e fluxo de um lado, sistema de componentes e implementação do outro. Desenhar e construir a mesma coisa encurta a distância entre a decisão e o que chega na tela. Este site é um exemplo, com design e código meus.',
     'about.p3': 'Procuro times que tratem interface como parte do produto, não como acabamento. Formado em design pela CESAR School. Baseado em Recife, disponível para remoto e aberto a mudança.',
     'about.helloPre': 'Sou o',
     'about.helloPost': ', design engineer. Desenho produto, prototipo e entrego a interface em código.',
@@ -57,7 +57,7 @@ const I18N = {
     'contact.title2': 'juntos.',
     'contact.sub': 'Recife, Brasil. Disponível para trabalho remoto e aberto a mudança. Inglês em nível B2.',
 
-    'footer.built': 'Desenhado e construído por Caio Torres — HTML, CSS e JavaScript, sem framework.'
+    'footer.built': 'Desenhado e construído por Caio Torres. HTML, CSS e JavaScript, sem framework.'
   },
 
   en: {
@@ -70,7 +70,7 @@ const I18N = {
     'hero.t1': 'Interfaces that',
     'hero.t2': 'solve',
     'hero.t3': 'the right problem.',
-    'hero.lead': 'I design digital products and build their interfaces. Research, flow, component systems and code — the whole path.',
+    'hero.lead': 'I design digital products and build their interfaces. Research, flow, component systems and code: the whole path.',
     'hero.ctaWork': 'See the work',
     'hero.ctaTalk': 'Talk to me',
     'hero.d1': 'Product Design',
@@ -97,7 +97,7 @@ const I18N = {
 
     'about.title': 'About me',
     'about.p1': 'Most good decisions happen before the first screen. That is why I start with the problem, not the layout.',
-    'about.p2': 'I work at the border between product and engineering: research and flow on one side, component systems and implementation on the other. Designing and building the same thing shortens the distance between the decision and what reaches the screen. This site is one example — the design and the code are mine.',
+    'about.p2': 'I work at the border between product and engineering: research and flow on one side, component systems and implementation on the other. Designing and building the same thing shortens the distance between the decision and what reaches the screen. This site is one example, with design and code of my own.',
     'about.p3': 'I look for teams that treat interface as part of the product, not as finishing. Trained in design at CESAR School. Based in Recife, available for remote work and open to relocation.',
     'about.helloPre': "I'm",
     'about.helloPost': ', a design engineer. I design product, prototype, and ship the interface in code.',

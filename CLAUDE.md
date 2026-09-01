@@ -237,6 +237,13 @@ A luz ambiente vive em `body` com `background-attachment: fixed`, porque
 a página tem mais de 5.000px e com `scroll` o gradiente esticaria pelo
 documento inteiro e sumiria.
 
+**O `.hero` não pinta fundo próprio.** Ele já pintou, e o resultado foi
+uma emenda visível: duas pilhas de gradiente diferentes encostando numa
+linha reta no fim da primeira dobra. Hoje o fundo do `body` atravessa e
+o brilho extra do início mora em `.hero::before`, mascarado para zerar
+antes da borda de baixo. Não devolva `background` ao `.hero`: a emenda
+volta, e ela não se resolve com ajuste fino de cor.
+
 O tema claro desliga tudo isso **por token** (`--amb-*: transparent`,
 `--hero-topo: var(--hero-bg)`), não por regra separada. É o que mantém
 `body` e `.hero` escritos uma vez só e a promessa do topo do arquivo de
@@ -264,6 +271,18 @@ Três regras que os textos atuais seguem:
 - **Credencial não abre parágrafo.** A CESAR School aparece, mas no fim
   do terceiro parágrafo do "sobre" — abrindo, o texto lê como currículo
   de recém-formado.
+
+**Sem travessões em texto visível.** O Caio pediu para tirar todos, por
+serem marca registrada de texto de IA, e a decisão vale para o que for
+escrito daqui em diante nos dois idiomas. Não basta trocar o caractere:
+refaça a pontuação. Os substitutos que funcionaram, nesta ordem de
+preferência: dois-pontos quando o que vem depois explica o que veio
+antes; parênteses para lista intercalada; vírgula para aposto curto; e
+ponto final quando a oração aguenta virar frase.
+
+Comentário de código pode manter travessão: não é texto do site. A
+verificação que importa é `document.body.innerText` das 20 páginas
+renderizadas (10 páginas × 2 idiomas), não um grep no fonte.
 
 Não invente fato que não está no site: cargo, empresa, datas, tipo de
 vínculo, disponibilidade. O carimbo do olho é o ano, não um selo de

@@ -59,7 +59,6 @@
 
   --on-accent:     #fff;
   --on-invert:     #08070d;          /* texto sobre botão claro */
-  --hero-bg:       #060509;
   --overlay:       rgba(8,7,13,.72);  /* cabeçalho ao rolar */
   --overlay-solid: rgba(8,7,13,.96);  /* menu mobile aberto */
   --scrim:         rgba(5,4,9,.55);   /* etiqueta sobre imagem */
@@ -77,8 +76,9 @@
   --amb-b:         rgba(70,46,168,.022);
   --hero-a:        rgba(78,46,178,.070);
   --hero-b:        rgba(58,38,146,.040);
-  --hero-topo:     #07060c;
-  --hero-baixo:    #050409;
+  /* Véu translúcido, não cor opaca: ele escurece o topo do início por
+     cima do fundo do body, em vez de substituí-lo. */
+  --hero-veu:      rgba(3,2,8,.55);
 
   /* Sombra deixa de ser preta pura: sombra neutra sobre fundo com matiz
      lê como sujeira. */
@@ -183,7 +183,6 @@
 
   --on-accent:     #fff;
   --on-invert:     #fbfbfd;
-  --hero-bg:       #f4f4f8;
   --overlay:       rgba(251,251,253,.78);
   --overlay-solid: rgba(251,251,253,.97);
   --scrim:         rgba(255,255,255,.72);
@@ -199,8 +198,7 @@
   --amb-b:         transparent;
   --hero-a:        transparent;
   --hero-b:        transparent;
-  --hero-topo:     var(--hero-bg);
-  --hero-baixo:    var(--hero-bg);
+  --hero-veu:      rgba(228,228,238,.55);
 
   --shadow-sm:     0 6px 20px rgba(12,12,24,.10);
   --shadow-md:     0 14px 34px rgba(12,12,24,.12);
@@ -476,15 +474,30 @@ button {
   display: flex;
   align-items: center;
   overflow: hidden;
-  /* Único lugar com um pouco mais de matiz, e ainda assim como
-     profundidade atrás da bolha. Sobre preto puro ela era um aro
-     flutuando no vazio; com um fundo, o miolo transparente dela passa a
-     ter o que mostrar. No tema claro os tokens colapsam para
-     var(--hero-bg) e o gradiente vira cor sólida. */
+  /* Sem fundo próprio de propósito: o do body atravessa. Quando o início
+     pintava a própria base, ela terminava em degrau contra a seção
+     seguinte — duas pilhas de gradiente diferentes encostando numa
+     linha reta. Compartilhando a base, a emenda deixa de existir por
+     construção, não por ajuste fino de cor. */
+  background: transparent;
+}
+
+/* O brilho extra do início mora aqui, e não no `background` do .hero,
+   porque assim ele pode ser mascarado. A máscara é o ponto: ela zera o
+   brilho antes da borda de baixo, então não há nada para emendar com a
+   seção seguinte. Os dois focos também subiram para não encostar no
+   limite inferior. */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   background:
-    radial-gradient(112% 82% at 78% 44%, var(--hero-a), transparent 60%),
-    radial-gradient( 82% 62% at  5% 96%, var(--hero-b), transparent 58%),
-    linear-gradient(180deg, var(--hero-topo) 0%, var(--hero-baixo) 100%);
+    radial-gradient(112% 78% at 78% 38%, var(--hero-a), transparent 62%),
+    radial-gradient( 78% 58% at  4% 64%, var(--hero-b), transparent 60%),
+    linear-gradient(180deg, var(--hero-veu) 0%, transparent 82%);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 48%, transparent 96%);
+          mask-image: linear-gradient(180deg, #000 0%, #000 48%, transparent 96%);
 }
 
 .hero-bg { position: absolute; inset: 0; pointer-events: none; }
