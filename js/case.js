@@ -27,6 +27,42 @@
     });
   }
 
+  /* ---------- metadados da página ----------
+
+     O case é um arquivo só, servido com ?p=<id>. Título, descrição e
+     canônico, portanto, não podem estar escritos no HTML: eles mudam a
+     cada projeto e só se sabe qual é depois de ler a URL.
+
+     Quem roda JavaScript antes de indexar (o robô do Google, por
+     exemplo) enxerga o que é escrito aqui. Os raspadores de prévia de
+     link do WhatsApp e do LinkedIn não rodam JavaScript, e para eles o
+     case.html já sai do servidor com um conjunto padrão do site no
+     lugar. Um case com prévia própria em rede social exigiria um HTML
+     por projeto, que é troca grande para ganho pequeno enquanto o site
+     não tem build step. */
+
+  var SITE = 'https://caiotorresdesign.com.br/';
+
+  function setMetaTag(attr, nome, valor) {
+    var el = document.head.querySelector('meta[' + attr + '="' + nome + '"]');
+    if (!el) {
+      el = document.createElement('meta');
+      el.setAttribute(attr, nome);
+      document.head.appendChild(el);
+    }
+    el.setAttribute('content', valor);
+  }
+
+  function setCanonical(url) {
+    var el = document.head.querySelector('link[rel="canonical"]');
+    if (!el) {
+      el = document.createElement('link');
+      el.rel = 'canonical';
+      document.head.appendChild(el);
+    }
+    el.href = url;
+  }
+
   /* ---------- blocos ---------- */
 
   /* A capa do case usa a primeira imagem do board (1400px, nítida).
@@ -237,7 +273,26 @@
     if (data.accent) root.style.setProperty('--accent', data.accent);
     else root.style.removeProperty('--accent');
     var p = project[lang];
-    document.title = p.title + ' · Caio Torres';
+    var titulo = p.title + ' · Caio Torres';
+    var url    = SITE + 'case.html?p=' + encodeURIComponent(id);
+    var capa   = SITE + heroImage();
+
+    document.title = titulo;
+    setCanonical(url);
+    setMetaTag('name',     'description',           p.subtitle);
+    setMetaTag('property', 'og:url',                url);
+    setMetaTag('property', 'og:title',              titulo);
+    setMetaTag('property', 'og:description',        p.subtitle);
+    setMetaTag('property', 'og:image',              capa);
+    setMetaTag('property', 'og:image:alt',          p.title);
+    setMetaTag('name',     'twitter:title',         titulo);
+    setMetaTag('name',     'twitter:description',   p.subtitle);
+    setMetaTag('name',     'twitter:image',         capa);
+    /* A capa do case não é 1200x630; sem as dimensões declaradas o
+       raspador mede a imagem sozinho em vez de acreditar num número
+       errado. */
+    document.head.querySelectorAll('meta[property="og:image:width"], meta[property="og:image:height"]')
+      .forEach(function (el) { el.remove(); });
 
     root.innerHTML =
       /* capa */

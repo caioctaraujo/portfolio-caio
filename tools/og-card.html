@@ -1,0 +1,155 @@
+<!--
+  Fonte do card de compartilhamento (assets/og/card-1.jpg), 1200x630.
+
+  É a primeira dobra do site reduzida a um retângulo: mesma marca, mesmo
+  contraste de peso no título, mesma bolha sangrando pela direita. Os
+  tokens de cor são copiados de css/style.css. A luz ambiente sobe de
+  alfa porque a do site é calibrada para 100svh e num card de 630px de
+  altura ela praticamente sumiria.
+
+  Como gerar de novo:
+
+    1. baixe o Inter e ponha os .woff2 ao lado deste arquivo
+       npm pack @fontsource/inter && tar xzf fontsource-inter-*.tgz
+       cp package/files/inter-latin-{300,400,600,700}-normal.woff2 .
+
+    2. copie a bolha para orb.webp
+       cp ../assets/home/orb-1300.webp orb.webp
+
+    3. renderize em 2x e reduza para 1200x630 (o downsample é o que
+       deixa o texto limpo), depois salve em JPEG qualidade 92:
+       o PNG dá 370 KB, o JPEG dá 49 KB e nesses gradientes escuros
+       não aparece banding nenhum.
+
+  Trocando o desenho, salve como card-2.jpg e atualize a URL nas metas
+  do index.html: WhatsApp e LinkedIn guardam a imagem em cache pela URL.
+-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: Inter; font-weight: 300; src: url(inter-latin-300-normal.woff2) format('woff2'); }
+  @font-face { font-family: Inter; font-weight: 400; src: url(inter-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: Inter; font-weight: 600; src: url(inter-latin-600-normal.woff2) format('woff2'); }
+  @font-face { font-family: Inter; font-weight: 700; src: url(inter-latin-700-normal.woff2) format('woff2'); }
+
+  /* Mesmos tokens do site. */
+  :root {
+    --bg:        #08070d;
+    --text:      #f4f4f7;
+    --text-soft: #a3a1ac;
+    --text-dim:  #7a7883;
+    --accent:    #7c5cff;
+    --accent-2:  #35d6f0;
+    /* A luz ambiente do site é calibrada para 100svh. Num card de 630px
+       ela praticamente some, então o alfa sobe — a matiz é a mesma. */
+    --hero-a:    rgba(84,50,192,.20);
+    --hero-b:    rgba(58,38,146,.085);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body { width: 1200px; height: 630px; }
+
+  body {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg);
+    font-family: Inter, sans-serif;
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .glow {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(72% 104% at 84% 48%, var(--hero-a), transparent 68%),
+      radial-gradient( 78% 62% at  2% 68%, var(--hero-b), transparent 60%);
+  }
+
+  /* Mesma ancoragem do .hero-orb: sangra pela direita, centrada na altura. */
+  .orb {
+    position: absolute;
+    top: 50%;
+    right: -104px;
+    width: 470px;
+    transform: translateY(-50%);
+  }
+
+  .inner {
+    position: absolute;
+    inset: 0;
+    padding: 66px 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  /* --- marca, igual ao cabeçalho do site --- */
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-mark {
+    width: 13px; height: 13px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 16px rgba(124,92,255,.9);
+  }
+  .brand-text { font-weight: 600; font-size: 27px; letter-spacing: -.02em; }
+
+  /* --- título: o mesmo contraste de peso da primeira dobra --- */
+  .title {
+    font-size: 53px;
+    line-height: 1.0;
+    letter-spacing: -.042em;
+    max-width: 570px;
+  }
+  .ht-a { display: block; font-weight: 400; }
+  .ht-b { display: block; font-weight: 700; letter-spacing: -.055em; }
+  .ht-c {
+    display: block;
+    font-weight: 300;
+    letter-spacing: -.035em;
+    color: var(--text-soft);
+  }
+
+  .foot {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 21px;
+    font-weight: 500;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #8b8895;
+  }
+  .dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--accent-2);
+    box-shadow: 0 0 10px var(--accent-2);
+  }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <img class="orb" src="orb.webp" alt="" />
+
+  <div class="inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <span class="brand-text">Caio Torres</span>
+    </div>
+
+    <h1 class="title">
+      <span class="ht-a">Design</span><span class="ht-b">que faz sentido,</span>
+      <span class="ht-c">do problema ao código.</span>
+    </h1>
+
+    <p class="foot">
+      <span class="dot"></span>
+      caiotorresdesign.com.br
+    </p>
+  </div>
+</body>
+</html>
