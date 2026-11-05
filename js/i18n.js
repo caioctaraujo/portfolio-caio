@@ -10,16 +10,16 @@ const I18N = {
     'nav.about': 'Sobre mim',
     'nav.contact': 'Contato',
 
-    'hero.eyebrow': 'Design engineer · Recife, Brasil',
+    'hero.eyebrow': 'Designer · Recife, Brasil',
     'hero.t1': 'Design',
-    'hero.t2': 'que faz sentido,',
-    'hero.t3': 'do problema ao código.',
-    'hero.lead': 'Desenho produto e escrevo o código dele.',
+    'hero.t2': 'que dá forma',
+    'hero.t3': 'ao que ainda é ideia.',
+    'hero.lead': 'Apps, sites, cartazes e campanhas, do primeiro rascunho à entrega.',
     'hero.ctaWork': 'Ver o trabalho',
     'hero.ctaTalk': 'Falar comigo',
 
     'work.title': 'Projetos',
-    'work.sub': 'Projetos de produto, interface e design gráfico. Em cada um: o problema, a decisão e o resultado.',
+    'work.sub': 'Apps, sites, cartazes, infográficos e publicidade. Em cada um: o problema, a decisão e o resultado.',
     'work.filterAll': 'Todos',
     'work.filterUx': 'UX & Produto',
     'work.filterGraphic': 'Design Gráfico',
@@ -36,11 +36,11 @@ const I18N = {
     'case.backHome': 'Voltar para a home',
 
     'about.title': 'Sobre mim',
-    'about.p1': 'A maior parte das decisões boas acontece antes da primeira tela. Por isso eu começo pelo problema, não pelo layout.',
-    'about.p2': 'Atuo na fronteira entre produto e engenharia: pesquisa e fluxo de um lado, sistema de componentes e implementação do outro. Desenhar e construir a mesma coisa encurta a distância entre a decisão e o que chega na tela. Este site é um exemplo, com design e código meus.',
-    'about.p3': 'Procuro times que tratem interface como parte do produto, não como acabamento. Formado em design pela CESAR School. Baseado em Recife, disponível para remoto e aberto a mudança.',
+    'about.p1': 'Toda ideia começa vaga. Meu trabalho é dar a ela uma forma que dá para ver, discutir e aprovar.',
+    'about.p2': 'O formato muda a cada projeto: app, site, cartaz, infográfico, campanha, vídeo. O processo não. Entender o problema de verdade, decidir o que importa e acompanhar a execução até o detalhe. Este site é um exemplo: desenhei e construí do zero.',
+    'about.p3': 'Procuro times e clientes que tratem design como parte do resultado, não como acabamento. Formado em design pela CESAR School. Baseado em Recife, disponível para remoto e aberto a mudança.',
     'about.helloPre': 'Sou o',
-    'about.helloPost': ', design engineer. Desenho produto, prototipo e entrego a interface em código.',
+    'about.helloPost': ', designer. Pego a ideia ainda solta e devolvo pronta para ser vista, usada e lançada.',
     'about.playlistChip': 'Minha playlist',
     'about.playlistCta': 'Ouvir no Spotify',
     'about.mapChip': 'Mapa',
@@ -48,8 +48,10 @@ const I18N = {
     'about.mapLocal': 'no meu relógio',
     'about.designTitle': 'Design',
     'about.codeTitle': 'Tech',
-    /* Única etiqueta de habilidade que muda de idioma; as outras
+    /* Só as etiquetas de habilidade que mudam de idioma; as outras
        (Figma, UI Design, Photoshop...) são iguais nos dois. */
+    'about.tagGraphic': 'Design gráfico',
+    'about.tagVideo': 'Edição de vídeo',
     'about.tagProto': 'Prototipagem',
 
     'contact.title1': 'Vamos trabalhar',
@@ -71,16 +73,16 @@ const I18N = {
     'nav.about': 'About',
     'nav.contact': 'Contact',
 
-    'hero.eyebrow': 'Design engineer · Recife, Brazil',
+    'hero.eyebrow': 'Designer · Recife, Brazil',
     'hero.t1': 'Design',
-    'hero.t2': 'that makes sense,',
-    'hero.t3': 'from problem to code.',
-    'hero.lead': 'I design the product and write its code.',
+    'hero.t2': 'that turns ideas',
+    'hero.t3': 'into finished work.',
+    'hero.lead': 'Apps, websites, posters, and campaigns, from first sketch to final file.',
     'hero.ctaWork': 'See the work',
     'hero.ctaTalk': 'Get in touch',
 
     'work.title': 'Work',
-    'work.sub': 'Product, interface, and graphic design. Each one shows the problem, the call I made, and what came of it.',
+    'work.sub': 'Apps, websites, posters, infographics, and ads. Each one shows the problem, the call I made, and what came of it.',
     'work.filterAll': 'All',
     'work.filterUx': 'UX & Product',
     'work.filterGraphic': 'Graphic Design',
@@ -97,11 +99,11 @@ const I18N = {
     'case.backHome': 'Back home',
 
     'about.title': 'About',
-    'about.p1': 'The best decisions get made before the first screen exists. So I start with the problem, not the layout.',
-    'about.p2': 'I work where product meets engineering: research and flows on one side, component systems and implementation on the other. Designing and building the same thing closes the gap between a decision and what actually ships. This site is one example. The design and the code are both mine.',
-    'about.p3': 'I look for teams that treat the interface as part of the product, not as a coat of paint at the end. Design degree from CESAR School. Based in Recife, available for remote work and open to relocation.',
+    'about.p1': 'Every idea starts out vague. My job is to give it a shape people can look at, argue about, and sign off on.',
+    'about.p2': "The format changes with every project: an app, a website, a poster, an infographic, a campaign, a video. The process doesn't. Figure out the real problem, decide what matters, and see the execution through down to the details. This site is one example. I designed it and built it from scratch.",
+    'about.p3': 'I look for teams and clients who treat design as part of the result, not a coat of paint at the end. Design degree from CESAR School. Based in Recife, available for remote work and open to relocation.',
     'about.helloPre': "I'm",
-    'about.helloPost': ', a design engineer. I design the product, prototype it, and ship the interface in code.',
+    'about.helloPost': ', a designer. I take loose ideas and get them ready to be seen, used, and launched.',
     /* "On repeat" é o que um site americano escreveria aqui. "My music
        playlist" é correto e soa a legenda de tradução. */
     'about.playlistChip': 'On repeat',
@@ -111,9 +113,11 @@ const I18N = {
     'about.mapLocal': 'my time',
     'about.designTitle': 'Design',
     'about.codeTitle': 'Tech',
+    'about.tagGraphic': 'Graphic design',
+    'about.tagVideo': 'Video editing',
     'about.tagProto': 'Prototyping',
 
-    'contact.title1': 'Let\'s build',
+    'contact.title1': 'Let\'s make',
     'contact.title2': 'something.',
     /* O português diz "Inglês em nível B2". Num site em inglês, declarar
        o próprio nível de inglês é justamente o que entrega que o texto
