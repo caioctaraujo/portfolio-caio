@@ -28,25 +28,27 @@
      cor literal — é o que permite o tema claro existir sem duplicar CSS. */
   color-scheme: dark;
 
-  /* O fundo não é preto puro: luminosidade 3,3% com matiz 262. O preto
-     absoluto some contra a moldura da tela e a página vira um buraco.
-     Este valor é escuro o suficiente para não competir com nada e alto
-     o suficiente para o olho registrar que ali tem uma superfície. */
-  --bg:            #08070d;
-  --bg-elev:       #0c0b13;
-  --surface:       #100f18;
+  /* O fundo não é preto puro: o preto absoluto some contra a moldura
+     da tela e a página vira um buraco. Este valor é escuro o suficiente
+     para não competir com nada e alto o suficiente para o olho registrar
+     que ali tem uma superfície.
+     Ele é neutro de propósito. Já foi violeta (matiz 262), e fundo roxo
+     com brilho roxo dava cara de template de IA. O roxo e o ciano ficam
+     onde são acento: marca, links, filtros, sombras dos cards. */
+  --bg:            #0a0a0b;
+  --bg-elev:       #0f0f11;
+  --surface:       #131315;
 
-  /* Linhas e superfícies elevadas seguem o mesmo matiz do fundo. Não se
-     vê conscientemente, mas linha cinza-neutra sobre fundo com matiz é
-     o tipo de coisa que faz o olho achar que tem algo errado sem saber
-     o quê. */
-  --line:          rgba(196,186,255,.07);
-  --line-strong:   rgba(196,186,255,.15);
-  --elev:          rgba(168,150,255,.03);
+  /* Linhas e superfícies elevadas seguem o fundo: branco com alfa, sem
+     matiz. Linha arroxeada sobre fundo neutro é o tipo de coisa que faz
+     o olho achar que tem algo errado sem saber o quê. */
+  --line:          rgba(255,255,255,.07);
+  --line-strong:   rgba(255,255,255,.15);
+  --elev:          rgba(255,255,255,.03);
 
   --text:          #f4f4f7;
   --text-soft:     #a3a1ac;
-  /* 4,6:1 sobre o --bg. O valor anterior (#6a6a76) dava 3,8:1, abaixo
+  /* 4,56:1 sobre o --bg. O valor anterior (#6a6a76) dava 3,8:1, abaixo
      do mínimo de 4,5:1 da WCAG para texto pequeno — e é justamente em
      texto pequeno que este token é usado. */
   --text-dim:      #7a7883;
@@ -54,36 +56,40 @@
   --accent:        #7c5cff;
   --accent-2:      #35d6f0;
   --accent-soft:   rgba(124,92,255,.14);
-  --accent-line:   var(--accent-line);
-  --accent-halo:   var(--accent-halo);
+  /* Estes dois apontavam para eles mesmos (var(--accent-line) dentro de
+     --accent-line), o que torna o token inválido: a borda e o halo do
+     hover dos cards não apareciam no tema escuro. */
+  --accent-line:   rgba(124,92,255,.40);
+  --accent-halo:   rgba(124,92,255,.12);
 
   --on-accent:     #fff;
   --on-invert:     #08070d;          /* texto sobre botão claro */
-  --overlay:       rgba(8,7,13,.72);  /* cabeçalho ao rolar */
-  --overlay-solid: rgba(8,7,13,.96);  /* menu mobile aberto */
-  --scrim:         rgba(5,4,9,.55);   /* etiqueta sobre imagem */
-  --media-bg:      linear-gradient(135deg, #14131d, #0a090f);
-  --vignette:      rgba(16,15,22,.72);
+  --overlay:       rgba(10,10,11,.72);  /* cabeçalho ao rolar */
+  --overlay-solid: rgba(10,10,11,.96);  /* menu mobile aberto */
+  --scrim:         rgba(6,6,7,.55);   /* etiqueta sobre imagem */
+  --media-bg:      linear-gradient(135deg, #161618, #0b0b0c);
+  --vignette:      rgba(18,18,20,.72);
 
   /* --- luz ambiente ---
      Dois focos muito fracos presos à viewport, para a página não ser um
-     retângulo chapado de 5.600px de altura, e um pouco mais de matiz
-     atrás da bolha. Matiz e intensidade são controles independentes: a
+     retângulo chapado de 5.600px de altura, e um pouco mais de luz
+     atrás da bolha. Branco, como o fundo: luz roxa aqui é o que fazia
+     o fundo inteiro ler como roxo. Matiz e intensidade são controles independentes: a
      cor decide a temperatura, o alfa decide a dose. Para afinar, mexa
      no alfa — é o parâmetro seguro. */
-  --amb-a:         rgba(96,62,208,.030);
-  --amb-b:         rgba(70,46,168,.022);
-  --hero-a:        rgba(78,46,178,.070);
-  --hero-b:        rgba(58,38,146,.040);
+  --amb-a:         rgba(255,255,255,.014);
+  --amb-b:         rgba(255,255,255,.010);
+  --hero-a:        rgba(255,255,255,.026);
+  --hero-b:        rgba(255,255,255,.014);
   /* Véu translúcido, não cor opaca: ele escurece o topo do início por
      cima do fundo do body, em vez de substituí-lo. */
-  --hero-veu:      rgba(3,2,8,.55);
+  --hero-veu:      rgba(4,4,5,.55);
 
-  /* Sombra deixa de ser preta pura: sombra neutra sobre fundo com matiz
-     lê como sujeira. */
-  --shadow-sm:     0 8px 26px rgba(4,3,9,.6);
-  --shadow-md:     0 18px 40px rgba(4,3,9,.6);
-  --shadow-lg:     0 24px 60px rgba(4,3,9,.5);
+  /* As sombras de profundidade seguem o fundo neutro. As de cor
+     (cards e capas) continuam roxas: ali a sombra é acento. */
+  --shadow-sm:     0 8px 26px rgba(0,0,0,.55);
+  --shadow-md:     0 18px 40px rgba(0,0,0,.55);
+  --shadow-lg:     0 24px 60px rgba(0,0,0,.5);
   --shadow-card:   0 24px 70px -28px rgba(124,92,255,.55);
   --shadow-cover:  0 40px 120px -50px rgba(124,92,255,.6);
   --btn-glow:      0 12px 40px rgba(255,255,255,.14);
@@ -585,7 +591,7 @@ button {
   /* Um degrau abaixo do topo da escala. Com a frase mais curta, o corpo
      maior empurrava o título para quatro linhas e a dobra ficava pesada
      — o oposto do que a frase curta procura. Em 72px ele fecha em duas
-     linhas em português e três em inglês.
+     linhas nos dois idiomas.
      A largura é em rem, não em ch: o `ch` depende da largura do
      caractere, então cada idioma quebrava num ponto diferente e o
      título avançava por baixo da bolha. */

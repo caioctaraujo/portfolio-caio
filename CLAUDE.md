@@ -134,6 +134,14 @@ invertido**: `--accent` e `--accent-2` escurecem, porque o roxo e o ciano
 do escuro não passam em contraste sobre fundo claro. Todos os pares de
 texto/fundo passam em AA (4.5:1) — conferido, não estimado.
 
+**O fundo é neutro; o roxo e o ciano são só acento.** Em novembro de
+2026 o Caio achou que o fundo roxo dava cara de site feito por IA. Saiu
+o matiz de tudo que é fundo (`--bg`, superfícies, linhas, véu, luz
+ambiente, sombras de profundidade). Ficou tudo que é cor de destaque:
+marca, links, filtros, sombra colorida dos cards, pino do mapa, favicon.
+Primeiro tirei os acentos também, e ele pediu de volta: o problema era
+o fundo, não a cor.
+
 O mapa do Sobre mim tem duas imagens (`.map-dark` / `.map-light`), trocadas
 por CSS. Filtrar em CSS sujaria as cores do tile.
 
@@ -143,7 +151,7 @@ A bolha é **imagem do Caio**, não é mais gerada aqui. Ele entregou um
 PNG de 4096px (7 MB) e essa é a fonte da verdade; o que o site serve sai
 dela, em `assets/home/`.
 
-Duas tentativas minhas foram descartadas por ele, nesta ordem — não
+Três tentativas minhas foram descartadas por ele, nesta ordem — não
 refaça nenhuma sem que ele peça:
 
 1. **`tools/orb.py`**, render procedural em numpy. O script continua no
@@ -153,6 +161,17 @@ refaça nenhuma sem que ele peça:
    camadas). O problema não era nitidez: gradiente cônico borrado gira
    uniforme e não reproduz a variação irregular da película, então a
    bolha ficava com cara de disco em rotação.
+3. **`tools/bolha.py`** (novembro de 2026, removido do repositório),
+   render espectral de película fina com reflexo só de luz, a pedido
+   dele, para tirar a silhueta de árvore do reflexo e ganhar resolução.
+   A física saiu certa e mesmo assim não serviu. O aro lia como borda
+   pintada de um círculo, não como luz: na bolha dele o aro são fios
+   finos de cor que estouram quase em branco, e o miolo tem reflexos
+   cinza largos do ambiente, que é o que faz ler como esfera
+   transparente. Cada ajuste (aro mais fino, franjas, arcos) chegava
+   mais perto e continuava "círculo colorido". Ele encerrou e manteve a
+   bolha original. Se um dia for retomado, o ponto de partida é esse
+   diagnóstico, não mais parâmetros.
 
 O processamento da imagem, que é onde ainda tem decisão técnica:
 
@@ -221,17 +240,16 @@ competiriam pela mesma propriedade `transform` e a bolha travaria.
 
 ## Fundo do tema escuro
 
-O fundo **não é preto puro** e isso é decisão, não descuido. `--bg` está
-em `#08070d`: luminosidade 3,3% com matiz 262. Preto absoluto some
-contra a moldura da tela e a página vira um buraco.
+O fundo **não é preto puro** e isso é decisão, não descuido. `--bg` é
+`#0a0a0b`, neutro. Preto absoluto some contra a moldura da tela e a
+página vira um buraco.
 
-Duas coisas foram calibradas junto com o Caio e uma delas custou três
-rodadas, então registre o aprendizado: **matiz e intensidade são
-controles independentes.** A cor decide a temperatura, o alfa decide a
-dose. Ele recusou 262 forte demais duas vezes, depois recusou uma versão
-ameixa (matiz ~318) que estava na dose certa mas quente demais. O
-resultado é 262 com os alfas da versão ameixa. Para afinar, **mexa nos
-alfas** (`--amb-a`, `--amb-b`, `--hero-a`, `--hero-b`), não nas cores.
+Ele já foi violeta (matiz 262), calibrado em três rodadas com o Caio, e
+virou neutro a pedido dele (ver "Tema claro e escuro"). O aprendizado
+daquelas rodadas continua valendo para a luz ambiente que ficou: **matiz e intensidade são controles independentes**, a cor
+decide a temperatura e o alfa decide a dose. Para afinar, **mexa nos
+alfas** (`--amb-a`, `--amb-b`, `--hero-a`, `--hero-b`), hoje branco a
+1–3%.
 
 A luz ambiente vive em `body` com `background-attachment: fixed`, porque
 a página tem mais de 5.000px e com `scroll` o gradiente esticaria pelo
@@ -263,16 +281,28 @@ O tema claro desliga tudo isso **por token** (`--amb-*: transparent`,
 `body` e `.hero` escritos uma vez só e a promessa do topo do arquivo de
 pé: nenhuma regra escreve cor literal.
 
-`--text-dim` é `#7a7883` e não pode escurecer: ele dá 4,6:1 sobre o
-`--bg`, e o valor antigo (`#6a6a76`) dava 3,8:1 — abaixo do mínimo de
-4,5:1 da WCAG para texto pequeno, que é exatamente onde este token é
-usado.
+`--text-dim` é `#7a7883` e não pode escurecer: ele dá 4,56:1 sobre o
+`--bg` neutro, e o valor antigo (`#6a6a76`) dava 3,8:1 — abaixo do
+mínimo de 4,5:1 da WCAG para texto pequeno, que é exatamente onde este
+token é usado. A folga é pequena: clarear o fundo exige conferir de
+novo.
 
 ## Voz do texto
 
 O Caio já reprovou duas coisas: linguagem que fala do que ele está
-aprendendo, e texto que soa amador. Ele é design engineer e o site
-afirma isso — não pede licença.
+aprendendo, e texto que soa amador. O site afirma o que ele faz, não
+pede licença.
+
+**O título é "designer", não "design engineer".** Ele mudou isso em
+novembro de 2026: "design engineer" é nichado e prendia o site a web.
+O portfólio tem app, site, cartaz, infográfico e publicidade, e o texto
+tem que servir para qualquer vaga de design. O fio que ele quer é o de
+quem tira a ideia do papel e entrega pronta, sem soar vendedor de
+sonho: nada de "transformo sonhos", "mágica", "realidade". A frase do
+início ("Design que dá forma ao que ainda é ideia") e a do "sobre"
+("Toda ideia começa vaga...") seguem esse tom. Código continua
+aparecendo como fato (este site foi construído por ele, as skills de
+Tech), nunca como a identidade.
 
 Três regras que os textos atuais seguem:
 
@@ -298,7 +328,7 @@ frase curta, o corpo maior empurrava para quatro linhas e a dobra ficava
 pesada, que é o oposto do que a frase curta procura. A largura é
 `44rem`, em rem e não em ch, porque `ch` depende da largura do caractere
 e cada idioma quebrava num ponto diferente. Com `text-wrap: balance`,
-fecha em duas linhas em português e três em inglês, sem viúva e sem
+fecha em duas linhas nos dois idiomas no desktop, sem viúva e sem
 encostar na bolha.
 
 **Sem travessões em texto visível.** O Caio pediu para tirar todos, por
@@ -346,8 +376,9 @@ vínculo, disponibilidade. O carimbo do olho é o ano, não um selo de
 ## Convenções
 
 - Idioma: tudo bilíngue PT/EN. Texto novo entra nos dois, sempre.
-- Posicionamento: Caio é **design engineer**, não alguém "em transição" ou
-  "aprendendo". Nenhum texto do site deve sugerir formação incompleta.
+- Posicionamento: Caio é **designer** (amplo: produto, gráfico, vídeo), não
+  alguém "em transição" ou "aprendendo". Nenhum texto do site deve sugerir
+  formação incompleta.
 - Nada de `localStorage` além da escolha de idioma (`ct-lang`).
 - Imagens: JPEG progressivo, largura máxima 1500px nos cases, 1200px nas capas.
 - Espaçamento e tipografia: só via token. Nada de px solto em margin, padding, gap ou font-size.
@@ -359,4 +390,12 @@ vínculo, disponibilidade. O carimbo do olho é o ano, não um selo de
 
 Nove projetos. Sports++ e Arce Technology são os dois cases completos.
 Pendências conhecidas: textos dos outros sete ainda são rascunho, links de
-LinkedIn e Instagram vazios, e o site ainda não está no ar.
+LinkedIn e Instagram vazios, e a prévia de link (`assets/og/card-1.jpg`)
+ainda mostra o título antigo. A fonte em `tools/og-card.html` já tem o
+texto novo, mas ainda copia o fundo roxo; ao gerar, use `--bg` e
+`--hero-*` neutros do `style.css` e salve como `card-2.jpg`.
+
+**O site está no ar** em https://caiotorresdesign.com.br (o `www`
+redireciona). Hospedagem na Vercel, ligada ao GitHub: **todo push na
+`main` vai direto para produção**, sem etapa de aprovação. Teste no
+localhost antes de dar push.
