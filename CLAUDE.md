@@ -390,10 +390,10 @@ vínculo, disponibilidade. O carimbo do olho é o ano, não um selo de
 
 Nove projetos. Sports++ e Arce Technology são os dois cases completos.
 Pendências conhecidas: textos dos outros sete ainda são rascunho, links de
-LinkedIn e Instagram vazios, e a prévia de link (`assets/og/card-1.jpg`)
-ainda mostra o título antigo. A fonte em `tools/og-card.html` já tem o
-texto novo, mas ainda copia o fundo roxo; ao gerar, use `--bg` e
-`--hero-*` neutros do `style.css` e salve como `card-2.jpg`.
+LinkedIn e Instagram vazios. A prévia de link é `assets/og/card-2.jpg`,
+gerada de `tools/og-card.html` (o passo a passo está no comentário do
+topo dele); se o título do início mudar, ela tem que ser refeita como
+`card-3.jpg`.
 
 **O site está no ar** em https://caiotorresdesign.com.br (o `www`
 redireciona). Hospedagem na Vercel, ligada ao GitHub: **todo push na

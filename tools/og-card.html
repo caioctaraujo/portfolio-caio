@@ -1,11 +1,11 @@
 <!--
-  Fonte do card de compartilhamento (assets/og/card-1.jpg), 1200x630.
+  Fonte do card de compartilhamento (assets/og/card-2.jpg), 1200x630.
 
   É a primeira dobra do site reduzida a um retângulo: mesma marca, mesmo
   contraste de peso no título, mesma bolha sangrando pela direita. Os
-  tokens de cor são copiados de css/style.css. A luz ambiente sobe de
-  alfa porque a do site é calibrada para 100svh e num card de 630px de
-  altura ela praticamente sumiria.
+  tokens de cor são copiados de css/style.css: fundo neutro, roxo só na
+  marca. A luz ambiente sobe de alfa porque a do site é calibrada para
+  100svh e num card de 630px de altura ela praticamente sumiria.
 
   Como gerar de novo:
 
@@ -21,8 +21,9 @@
        o PNG dá 370 KB, o JPEG dá 49 KB e nesses gradientes escuros
        não aparece banding nenhum.
 
-  Trocando o desenho, salve como card-2.jpg e atualize a URL nas metas
-  do index.html: WhatsApp e LinkedIn guardam a imagem em cache pela URL.
+  Trocando o desenho, salve com o número seguinte (card-3.jpg) e
+  atualize a URL nas metas do index.html e do case.html: WhatsApp e
+  LinkedIn guardam a imagem em cache pela URL.
 -->
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -36,16 +37,17 @@
 
   /* Mesmos tokens do site. */
   :root {
-    --bg:        #08070d;
+    --bg:        #0a0a0b;
     --text:      #f4f4f7;
     --text-soft: #a3a1ac;
     --text-dim:  #7a7883;
     --accent:    #7c5cff;
     --accent-2:  #35d6f0;
     /* A luz ambiente do site é calibrada para 100svh. Num card de 630px
-       ela praticamente some, então o alfa sobe — a matiz é a mesma. */
-    --hero-a:    rgba(84,50,192,.20);
-    --hero-b:    rgba(58,38,146,.085);
+       ela praticamente some, então o alfa sobe. Branca, como no site:
+       luz roxa aqui faria o fundo ler como roxo. */
+    --hero-a:    rgba(255,255,255,.07);
+    --hero-b:    rgba(255,255,255,.035);
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -98,14 +100,16 @@
   .brand-text { font-weight: 600; font-size: 27px; letter-spacing: -.02em; }
 
   /* --- título: o mesmo contraste de peso da primeira dobra --- */
+  /* Duas linhas, quebradas no mesmo ponto do site. Com a frase mais
+     curta o corpo sobe de 53 para 62px e ocupa o espaço que sobrava. */
   .title {
-    font-size: 53px;
+    font-size: 62px;
     line-height: 1.0;
     letter-spacing: -.042em;
-    max-width: 570px;
+    max-width: 700px;
   }
-  .ht-a { display: block; font-weight: 400; }
-  .ht-b { display: block; font-weight: 700; letter-spacing: -.055em; }
+  .ht-a { font-weight: 400; }
+  .ht-b { font-weight: 700; letter-spacing: -.055em; }
   .ht-c {
     display: block;
     font-weight: 300;
@@ -142,7 +146,7 @@
     </div>
 
     <h1 class="title">
-      <span class="ht-a">Design</span><span class="ht-b">que dá forma</span>
+      <span class="ht-a">Design</span> <span class="ht-b">que dá forma</span>
       <span class="ht-c">ao que ainda é ideia.</span>
     </h1>
 
